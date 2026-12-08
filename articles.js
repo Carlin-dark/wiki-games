@@ -13544,6 +13544,213 @@ const articlesDatabase = {
             <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
         `
     },
+    "how-to-date-a-sleep-paralysis-demon": {
+        title: "How to date a Sleep Paralysis Demon (H2DS)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Demo Completa — Todos os 7 Finais",
+                url: "https://www.youtube.com/watch?v=Y6o64Qh7uFQ"
+            },
+            {
+                title: "Todos os Finais (ManlyBadassHero)",
+                url: "https://www.youtube.com/watch?v=e5Xm7broXP4"
+            },
+            {
+                title: "I have to date my paralysis demon now",
+                url: "https://www.youtube.com/watch?v=FM4m328VudE"
+            },
+            {
+                title: "Gameplay — Parte 2",
+                url: "https://www.youtube.com/watch?v=yM6COCJaT0c"
+            },
+            {
+                title: "Gameplay — Snek Tries",
+                url: "https://www.youtube.com/watch?v=pAbJjh9eDAM"
+            },
+            {
+                title: "Endings 1–3 (Sem Comentário)",
+                url: "https://www.youtube.com/watch?v=0cuulAlX4Q8"
+            }
+        ],
+        categories: ["Visual Novel", "Horror", "Dating Sim", "Terror Psicológico", "Comédia Negra", "Monster Girl", "Gratuito para Jogar", "Indie"],
+        summary: "Dust é um homem desempregado e entediado que pesquisa na internet e encontra um jeito de invocar o Demônio da Paralisia do Sono durante um lockdown governamental. Ele precisa sobreviver de qualquer forma — seja evitando, lutando ou até namorando a criatura. Desenvolvido pelo artista tailandês SFour na engine Ren'Py, o jogo conta com Parte 1 (sobrevivência, 7 finais) e Parte 2 (interações aprofundadas, minigame de mapa e 3 finais), com Parte 3 já anunciada.",
+        infobox: {
+            image: "https://img.itch.zone/aW1hZ2UvNDUyODI2MC8yNjk4OTAxMC5wbmc=/original/t1rE%2B0.png",
+            data: {
+                "Título": "How to date a Sleep Paralysis Demon (H2DS)",
+                "Título da Parte 1": "How to survive a Sleep Paralysis Demon",
+                "Desenvolvedor": "SFour (dev solo, tailandês, artista)",
+                "Publicadora": "SFour (autopublicado)",
+                "Motor": "Ren'Py",
+                "Status": "Em desenvolvimento (Parte 1 + Parte 2 lançadas; Parte 3 anunciada)",
+                "Gêneros": "Visual Novel, Horror, Dating Sim, Psychological Horror, Dark Comedy, Monster Girl",
+                "Plataformas": "Windows, macOS, Android (APK), HTML5 (navegador)",
+                "Lançamento Parte 1": "5 de maio de 2026 (demo)",
+                "Lançamento Parte 2": "7 de novembro de 2026 (v2.0)",
+                "Classificação": "15+ (VNDB — sangue, muitos olhos, imagens piscantes, teor levemente sugestivo; sem nudez explícita)",
+                "Preço": "Gratuito / Name your own price (doação opcional)",
+                "Nota itch.io": "4,5/5 (227 avaliações)",
+                "Finais": "7 na Parte 1 + 3 na Parte 2"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse, Lore e Estrutura" },
+            { id: "personagens", text: "2. Personagens e Conexões" },
+            { id: "galeria", text: "3. Galeria de Imagens" },
+            { id: "links", text: "4. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página Oficial no itch.io (Download + Build Web)",
+                    url: "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon"
+                },
+                {
+                    label: "Perfil do Desenvolvedor (SFour — itch.io)",
+                    url: "https://sfour-s4.itch.io/"
+                },
+                {
+                    label: "Devlog da Parte 2 (v2.0)",
+                    url: "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon/devlog/1760458/part-2-update"
+                },
+                {
+                    label: "Twitter / X do Desenvolvedor",
+                    url: "https://x.com/SFour_S4"
+                },
+                {
+                    label: "Bluesky do Desenvolvedor",
+                    url: "https://bsky.app/profile/sfour-s4.bsky.social"
+                },
+                {
+                    label: "YouTube do Desenvolvedor (Speedpaints)",
+                    url: "https://www.youtube.com/@SFour_Artist_GameDev"
+                },
+                {
+                    label: "VNDB (v64712)",
+                    url: "https://vndb.org/v64712"
+                },
+                {
+                    label: "Ficha da Release Demo no VNDB (r155361)",
+                    url: "https://vndb.org/r155361"
+                },
+                {
+                    label: "Wiki Fandom",
+                    url: "https://southeast-asia-game.fandom.com/wiki/How_to_date_a_Sleep_Paralysis_Demon"
+                },
+                {
+                    label: "Jogo Anterior (How to Date an Entity)",
+                    url: "https://sfour-s4.itch.io/how-to-date-an-entity"
+                }
+            ],
+            files: [
+                {
+                    label: "itch.io Oficial — Windows / macOS / Android APK (v2.0)",
+                    url: "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon/purchase",
+                    details: "PC (564 MB) · Mac (559 MB) · APK (573 MB) — coloque 0 para baixar grátis"
+                },
+                {
+                    label: "Jogar no Navegador (Build HTML5 Oficial — itch.io)",
+                    url: "https://sfour-s4.itch.io/how-to-date-a-sleep-paralysis-demon",
+                    details: "Player embutido direto no navegador, sem necessidade de instalação"
+                },
+                {
+                    label: "Espelho Web — howtodateasleepparalysisdemon.com",
+                    url: "https://howtodateasleepparalysisdemon.com/",
+                    details: "Fan-host jogável no navegador"
+                },
+                {
+                    label: "Espelho Web — The Kid at the Back",
+                    url: "https://thekidattheback.net/how-to-date-a-sleep-paralysis-demon/",
+                    details: "Fan-host jogável no navegador"
+                },
+                {
+                    label: "Espelho Web — HorrorGames.io",
+                    url: "https://horrorgames.io/how-to-date-a-sleep-paralysis-demon",
+                    details: "Fan-host jogável no navegador"
+                },
+                {
+                    label: "Espelho Web — Play-Games.com",
+                    url: "https://www.play-games.com/game/41161/how-to-date-a-sleep-paralysis-demon.html",
+                    details: "Fan-host jogável no navegador"
+                },
+                {
+                    label: "Espelho Web — PlayMiniGames (Parte 2)",
+                    url: "https://playminigames.net/game/how-to-date-a-sleep-paralysis-demon-part-2",
+                    details: "Fan-host jogável no navegador"
+                },
+                {
+                    label: "Pixeldrain — PC + Android (v1.0)",
+                    url: "https://pixeldrain.com/u/YL8TwYah",
+                    details: "Reupload da primeira versão"
+                },
+                {
+                    label: "Google Drive — APK Traduzido para Vietnamita (Rem Gose)",
+                    url: "https://drive.google.com/file/d/1BdC072PYijdHzmtGnuPmL7mUevqaURuG/view",
+                    details: "Versão Android com tradução em vietnamita e patch de correção"
+                },
+                {
+                    label: "Agregador de Downloads (howtodateasleepparalysisdemon.live)",
+                    url: "https://howtodateasleepparalysisdemon.live/download",
+                    details: "Atenção: links assinados do itch.io podem expirar; prefira a página oficial"
+                }
+            ],
+            installation: {
+                title: "Como Baixar e Jogar (PC, Mac, Android e Navegador)",
+                steps: [
+                    "Download Oficial Grátis (itch.io): Acesse o link oficial de compra/download no itch.io, insira o valor 0 (ou qualquer doação opcional) e baixe o pacote correspondente ao seu sistema: v2.0 para Windows (564 MB), macOS (559 MB) ou Android APK (573 MB). A versão anterior v1.1 (PC 393 MB / Mac 387 MB / APK 401 MB) também permanece listada na página.",
+                    "PC e macOS: Extraia o arquivo compactado baixado e execute o iniciador do Ren'Py para começar.",
+                    "Android: Instale o arquivo APK oficial (v2.0) habilitando a instalação de fontes desconhecidas nas configurações do dispositivo.",
+                    "Navegador (HTML5): Caso prefira não instalar nada, abra a página oficial no itch.io ou qualquer um dos espelhos web listados para jogar diretamente pelo navegador.",
+                    "Idioma: O jogo está disponível apenas em inglês (não há tradução oficial ou de fãs para o português até o momento)."
+                ]
+            }
+        },
+        content: `
+            <div style="background-color: #332211; border-left: 4px solid #ff9933; padding: 12px; margin-bottom: 20px; border-radius: 4px;">
+                <p style="margin: 0; color: #ffcc88;"><strong>AVISO DE CONTEÚDO (15+):</strong> Contém sangue, tripofobia/muitos olhos, imagens piscantes (fotossensibilidade) e teor levemente sugestivo, sem nudez explícita até a versão atual.</p>
+            </div>
+
+            <p><strong>How to date a Sleep Paralysis Demon</strong> (abreviado como <strong>H2DS</strong>) é uma visual novel independente que mistura horror psicológico, comédia negra e simulação de namoro (<em>dating sim</em>), desenvolvida na engine <em>Ren'Py</em> pelo artista solo tailandês <strong>SFour</strong>. O desenvolvedor declara abertamente que utiliza IA apenas para auxílio em código e revisão gramatical — toda a arte e ilustrações são feitas manualmente por ele, com <em>speedpaints</em> publicados em seu canal oficial.</p>
+
+            <h2 id="sinopse">Sinopse, Lore e Estrutura</h2>
+            <p>Em <strong>19 de junho de 1997</strong>, durante uma forte tempestade, um lockdown governamental é decretado após a violação da instalação <strong>SFR</strong> e a fuga de uma figura alta pela região. Sofrendo de insônia, desempregado e entediado, <strong>Dust</strong> vê a notícia na televisão, encontra um site de invocação na internet e decide chamar o Demônio da Paralisia do Sono — metendo-se em uma situação em que precisa sobreviver evitando, lutando ou tentando namorar a entidade.</p>
+            <ul>
+                <li><strong>Parte 1 (<em>How to survive a Sleep Paralysis Demon</em>):</strong> Focada puramente em sobrevivência, representando cerca de 50% do conteúdo planejado, com <strong>7 finais</strong> baseados nas decisões do jogador.</li>
+                <li><strong>Parte 2 (v2.0):</strong> Expande significativamente as formas de interação com o monstro, adicionando <strong>3 novos finais</strong>, minigame de mapa, sistema de conquistas (<em>achievements</em>) e aprofundamento na lore.</li>
+                <li><strong>Parte 3 (Anunciada):</strong> Prometida para encerrar a história e entregar o "encontro de verdade".</li>
+            </ul>
+
+            <h2 id="personagens">Personagens e Conexões</h2>
+            <ul>
+                <li><strong>Dust:</strong> O protagonista (nomeável pelo jogador, nascido em 19/06/1997), um jovem insone e entediado que invoca a criatura por conta própria.</li>
+                <li><strong>SPD / "Ember":</strong> O Demônio da Paralisia do Sono, caracterizado por possuir quatro braços e vestir uma camisa de força / jaleco de laboratório.</li>
+                <li><strong>Universo Conectado:</strong> Sucessor espiritual de <em>How to Date an Entity (and stay alive)</em>, do mesmo desenvolvedor, apresentando crossover direto com a instalação <strong>SFR Facility</strong> e a personagem <strong>SFR-044 / Mrs.</strong></li>
+            </ul>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://img.itch.zone/aW1hZ2UvNDUyODI2MC8zMTkzODI2MC5wbmc=/original/MWmjll.png" alt="Key Art 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvNDUyODI2MC8zMTkzODI1OS5wbmc=/original/Ct0cgO.png" alt="Key Art 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://html-classic.itch.zone/html/20515669/web-presplash.jpg" alt="Presplash do Jogo" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/cv/75/132975.jpg" alt="Capa VNDB" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://s.howtodateasleepparalysisdemon.com/games/how-to-date-a-sleep-paralysis-demon/cover.webp" alt="Capa Bedroom" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://s.howtodateasleepparalysisdemon.com/games/how-to-date-a-sleep-paralysis-demon/bedroom.webp" alt="Screenshot Bedroom" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://s.howtodateasleepparalysisdemon.com/games/how-to-date-a-sleep-paralysis-demon/sleep-room.webp" alt="Screenshot Sleep Room" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://s.howtodateasleepparalysisdemon.com/games/how-to-date-a-sleep-paralysis-demon/window-eye.webp" alt="Screenshot Window Eye" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://s.howtodateasleepparalysisdemon.com/games/how-to-date-a-sleep-paralysis-demon/corner-encounter.webp" alt="Screenshot Corner Encounter" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://howtodateasleepparalysisdemon.live/horror-games/How%20to%20date%20survive%20a%20Sleep%20Paralysis/1.png" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://howtodateasleepparalysisdemon.live/horror-games/How%20to%20date%20survive%20a%20Sleep%20Paralysis/2.png" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://howtodateasleepparalysisdemon.live/horror-games/How%20to%20date%20survive%20a%20Sleep%20Paralysis/3.png" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/southeast-asia-game/images/a/a2/ONDqJ8.png/revision/latest?cb=20260506082921" alt="Key Art da Demo" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/southeast-asia-game/images/f/fb/3kiKF5.png/revision/latest?cb=20260506084843" alt="The anomaly and Dust" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/southeast-asia-game/images/3/3d/T1rE%2B0.png/revision/latest?cb=20260506085328" alt="Menu Principal" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte a página oficial no itch.io, os downloads gratuitos para Windows, macOS e Android (APK), os espelhos jogáveis direto no navegador e os gameplays na seção acima.</p>
+        `
+    },
     "trainwreck": {
         title: "Trainwreck",
         categories: ["Visual Novel", "Indie", "Slice of Life", "Drama"],
