@@ -11915,6 +11915,412 @@ const articlesDatabase = {
             <p>Consulte o site oficial da HuniePot, a página da Steam, os links de download para PC e Android e as instruções de instalação na seção acima.</p>
         `
     },
+
+    "the-dark-side-of-hansel-and-gretel": {
+        title: "The Dark Side of Hansel and Gretel (ヘンゼルとグレーテルDS ダークサイド)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Gameplay Completo (Todos os Finais)",
+                url: "https://www.youtube.com/watch?v=cGk3fA5x5hk"
+            },
+            {
+                title: "Gameplay em PT-BR",
+                url: "https://www.youtube.com/watch?v=IrHPF0-lbG0"
+            }
+        ],
+        categories: ["ADV", "Point-and-Click", "Terror", "Conto de Fadas", "Yandere", "Ero-guro", "Visual Novel", "Gratuito para Jogar", "Indie"],
+        summary: "João e Maria são filhos de um lenhador pobre e são abandonados na floresta. Cada caminho escolhido muda o destino deles — um monstro, uma bruxa, uma casa estranha com adultos nus, ou a própria irmã. Todos os cinco finais são deprimentes; não existe final feliz. Gretel é uma yandere em potencial, fala de si mesma na terceira pessoa e é obcecada pelo irmão (com forte teor incestuoso implícito). Continuação espiritual de The Dark Side of Red Riding Hood, da desenvolvedora CHARON.",
+        infobox: {
+            image: "https://enoshima210.work/wp-content/uploads/2019/05/hg.jpg",
+            data: {
+                "Título Original": "ヘンゼルとグレーテルDS（ダークサイド） / Hanseru to Gureteru Dakku Saido",
+                "Título em Inglês": "The Dark Side of Hansel and Gretel / Hansel and Gretel DS",
+                "Desenvolvedora": "CHARON (ねこふじかおる / Kaoru Nekofuji) — Studio Charon",
+                "Publicadora": "CHARON (autopublicado, freeware)",
+                "Engine": "TyranoScript",
+                "Gêneros": "ADV de fuga/point-and-click, terror, conto de fadas, yandere, ero-guro",
+                "Plataformas": "Windows PC e navegador (compatível com smartphone)",
+                "Lançamento": "08 de maio de 2019 (versão EN não oficial: 03/10/2021)",
+                "Duração": "40–60 minutos (4 finais TRUE + 1 BAD)",
+                "Classificação": "15+ (Freem!/VNDB, por conteúdo sexual e violência) / 18+ (Wiki RPG Maker)",
+                "Prêmios": "Menção honrosa — Tyrano Game Fest 2019; Prêmio de Mérito — NicoNico Jisaku Game Fest 2020"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Premissa" },
+            { id: "gameplay", text: "2. Características, Notas e Avaliações" },
+            { id: "personagens", text: "3. Personagens" },
+            { id: "requisitos", text: "4. Requisitos e Compatibilidade Mobile" },
+            { id: "galeria", text: "5. Galeria de Imagens" },
+            { id: "links", text: "6. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página Oficial do Jogo",
+                    url: "https://enoshima210.work/hg/"
+                },
+                {
+                    label: "Site do Estúdio CHARON",
+                    url: "https://enoshima210.work/"
+                },
+                {
+                    label: "Diretrizes de Gameplay / Streaming",
+                    url: "https://enoshima210.work/guide/"
+                },
+                {
+                    label: "Artbook Oficial (BOOTH)",
+                    url: "https://charon-fuji.booth.pm/items/1359327"
+                },
+                {
+                    label: "ReadMe Oficial (Freem!)",
+                    url: "https://www.freem.ne.jp/win/readme/20188"
+                },
+                {
+                    label: "VNDB (v25758)",
+                    url: "https://vndb.org/v25758"
+                },
+                {
+                    label: "TV Tropes",
+                    url: "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheDarkSideOfHanselAndGretel"
+                },
+                {
+                    label: "Wiki RPG Maker",
+                    url: "https://rpgmaker.fandom.com/wiki/The_Dark_Side_of_Hansel_and_Gretel"
+                },
+                {
+                    label: "RAWG",
+                    url: "https://rawg.io/games/the-dark-side-of-hansel-and-gretel"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — Navegador + ZIP Oficial (v1.01 — ~48.5 MB)",
+                    url: "https://www.freem.ne.jp/win/game/20188",
+                    details: "Versão oficial gratuita em japonês (PC e navegador)"
+                },
+                {
+                    label: "NovelGame / ノベコレ — Navegador + Windows",
+                    url: "https://novelgame.jp/games/show/1854",
+                    details: "Versão oficial gratuita para jogar online ou baixar"
+                },
+                {
+                    label: "Download Direto Windows (NovelGame)",
+                    url: "https://novelgame.jp/games/download/win/1854",
+                    details: "Executável direto oficial para Windows"
+                },
+                {
+                    label: "Patch de Tradução Inglês (Tico Translations — douwa.tpatch)",
+                    url: "https://tico-tl.tumblr.com/post/664024814546239488/hansel-and-gretel-ds-en-patch",
+                    details: "Patch não oficial em inglês"
+                },
+                {
+                    label: "Reupload no itch.io (Japonês — por namoniya)",
+                    url: "https://itch.io/c/2314272/funni-games",
+                    details: "Coleção no itch.io (procure por 'The Dark Side Of Hansel and Gretel')"
+                },
+                {
+                    label: "Mirror Agregador (IndieAppsGames)",
+                    url: "https://indieappsgames.com/new-games/the-dark-side-of-hansel-and-gretel-free-visual-novel-windows/",
+                    details: "Espelho alternativo para Windows"
+                },
+                {
+                    label: "Bônus: Outro Jogo 'Hansel' (himawariness) — Post Zero Corpse PT-BR",
+                    url: "https://www.zerocorpse.com.br/2019/06/hanseltraducao.html",
+                    details: "Jogo distinto de mesmo tema traduzido para PT-BR"
+                },
+                {
+                    label: "Bônus: 'Hansel' PT-BR (MediaFire RAR)",
+                    url: "https://www.mediafire.com/file/z0ks7vvzsspf28v/HanselPTBR2.rar/file",
+                    details: "Download do jogo 'Hansel' (himawariness) em português"
+                },
+                {
+                    label: "Bônus: 'Hansel' PT-BR (MediaFire ZIP Alternativo)",
+                    url: "https://www.mediafire.com/file/dooctt2yip98kjs/HanselPTBRZIP.zip/file",
+                    details: "Espelho alternativo ZIP do jogo 'Hansel' em português"
+                }
+            ],
+            installation: {
+                title: "Como Instalar e Aplicar o Patch",
+                steps: [
+                    "Baixe o jogo oficial gratuitamente pelo Freem! ou NovelGame e extraia o arquivo compactado para uma pasta própria.",
+                    "Para aplicar a tradução em inglês (Tico Translations), baixe o arquivo 'douwa.tpatch' e coloque-o na mesma pasta do executável 'HanselandGretel_DS.exe'.",
+                    "Android / Celular: Não existe APK oficial. Para jogar no smartphone, acesse a versão de navegador diretamente pelo Freem! ou NovelGame (a página oficial declara suporte a dispositivos móveis) ou utilize um player compatível com TyranoScript.",
+                    "Nota sobre idiomas: Além do patch em inglês, o VNDB lista traduções feitas por fãs em espanhol, russo e indonésio. Não há patch de tradução disponível em PT-BR para este título."
+                ]
+            }
+        },
+        content: `
+            <div style="background-color: #331111; border-left: 4px solid #ff4444; padding: 12px; margin-bottom: 20px; border-radius: 4px;">
+                <p style="margin: 0; color: #ff8888;"><strong>AVISO DE CONTEÚDO (15+ / 18+):</strong> Este jogo aborda temas sombrios e perturbadores, incluindo violência, terror psicológico, ero-guro, nudez, conteúdo sexual implícito/explícito e obsessão yandere/incestuosa. Discrição estritamente recomendada.</p>
+            </div>
+
+            <p><strong>The Dark Side of Hansel and Gretel</strong> (<em>ヘンゼルとグレーテルDS ダークサイド</em>) é um jogo indie gratuito de aventura point-and-click e terror desenvolvido por <strong>Kaoru Nekofuji</strong> do estúdio japonês <strong>CHARON</strong> utilizando a engine <em>TyranoScript</em>. Lançado em maio de 2019 e premiado no <em>Tyrano Game Fest 2019</em> e no <em>NicoNico Jisaku Game Fest 2020</em>, o título serve como continuação espiritual de <em>The Dark Side of Red Riding Hood</em>.</p>
+
+            <h2 id="sinopse">Sinopse e Premissa</h2>
+            <p>João (Hansel) e Maria (Gretel) são filhos de um lenhador pobre que acabam abandonados na floresta. Cada caminho escolhido pelo jogador altera drasticamente o destino dos irmãos — colocando-os diante de um monstro, uma bruxa, uma casa bizarra habitada por adultos nus ou até mesmo contra a própria irmã.</p>
+            <p>Todos os cinco finais disponíveis (4 finais <em>TRUE</em> e 1 final <em>BAD</em>) são sombrios e deprimentes — não existe final feliz. Gretel demonstra traços intensos de <em>yandere</em>, referindo-se a si mesma na terceira pessoa e nutrindo uma obsessão doentia pelo irmão com forte teor incestuoso implícito.</p>
+
+            <h2 id="gameplay">Características, Notas e Avaliações</h2>
+            <ul>
+                <li><strong>Estrutura ADV / Point-and-Click:</strong> Narrativa interativa curta (40 a 60 minutos) focada em investigação de cenários, escolhas de rota e desfechos macabros.</li>
+                <li><strong>Recepção:</strong> Possui média de <strong>5,42/10</strong> no VNDB (baseada em 75 avaliações, ocupando o rank 3.894).</li>
+                <li><strong>Contato do Autor:</strong> Para dúvidas ou suporte oficial, o desenvolvedor disponibiliza o e-mail <code>charon.fuji@gmail.com</code>.</li>
+            </ul>
+
+            <h2 id="personagens">Personagens</h2>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 20px; justify-content: center;">
+                <div style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; text-align: center;">
+                    <img src="https://enoshima210.work/wp-content/uploads/2019/05/f1.png" alt="Personagem 1" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 8px;" loading="lazy">
+                </div>
+                <div style="flex: 1; min-width: 180px; background: rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; text-align: center;">
+                    <img src="https://enoshima210.work/wp-content/uploads/2019/05/f2.png" alt="Personagem 2" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 8px;" loading="lazy">
+                </div>
+            </div>
+
+            <h2 id="requisitos">Requisitos e Compatibilidade Mobile</h2>
+            <ul>
+                <li><strong>Plataformas:</strong> Windows PC (executável leve de ~48,5 MB) e navegadores web modernos (HTML5 via TyranoScript).</li>
+                <li><strong>Dispositivos Móveis:</strong> Não possui APK dedicado, mas funciona diretamente pelo navegador do celular através das plataformas Freem! ou NovelGame.</li>
+            </ul>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/8.png" alt="Screenshot Oficial 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/2.png" alt="Screenshot Oficial 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/1.png" alt="Screenshot Oficial 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/5.png" alt="Screenshot Oficial 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/4.png" alt="Screenshot Oficial 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/05/7.png" alt="Screenshot Oficial 6" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/20188/w500/h0/mratio/ejpg/" alt="Screenshot Freem 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/20188_2/w500/h0/mratio/ejpg/" alt="Screenshot Freem 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/20188_3/w500/h0/mratio/ejpg/" alt="Screenshot Freem 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/20188_4/w500/h0/mratio/ejpg/" alt="Screenshot Freem 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/20188_5/w500/h0/mratio/ejpg/" alt="Screenshot Freem 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/39/188939.jpg" alt="Screenshot VNDB 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/40/188940.jpg" alt="Screenshot VNDB 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/41/188941.jpg" alt="Screenshot VNDB 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/42/188942.jpg" alt="Screenshot VNDB 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/43/188943.jpg" alt="Screenshot VNDB 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://media.rawg.io/media/resize/420/-/screenshots/a5b/a5b4d4c3f449f3fc8fdb3a0b608f9abb.jpg" alt="Screenshot RAWG 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://media.rawg.io/media/resize/200/-/screenshots/7c3/7c328270c85304c6f6ba3a41d1d25fbb.jpg" alt="Screenshot RAWG 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/cv/66/38866.jpg" alt="Capa VNDB" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.tvtropes.org/pmwiki/pub/images/hansel_and_gretel_ds.png" alt="Capa TV Tropes" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links oficiais e downloads</h2>
+            <p>Consulte a página oficial da CHARON, os links gratuitos no Freem! e NovelGame, o patch de tradução em inglês e os downloads bônus na seção acima.</p>
+        `
+    },
+    "the-dark-side-of-red-riding-hood": {
+        title: "The Dark Side of Red Riding Hood (赤ずきんダークサイド / Akazukin Dakku Saido)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Gameplay PT-BR no YouTube",
+                url: "https://www.youtube.com/watch?v=qq4PL8flOl4"
+            }
+        ],
+        categories: ["Terror Psicológico", "Exploração", "ADV", "Conto de Fadas", "Ero-guro", "RPG Maker", "Gratuito para Jogar", "Indie"],
+        summary: "Chapeuzinho é mandada pela mãe levar vinho e um bolo à avó doente, com o aviso 'não saia do caminho'. Ao longo da estrada há cinco bifurcações; cada desvio leva a um final diferente — e todos são ruins. Só o final 'Good Girl', indo reto, é tranquilo. Protagonista muda; a habilidade dela na ficha é 'Silêncio'. Primeiro jogo da linha 'Dark Side' da desenvolvedora CHARON.",
+        infobox: {
+            image: "https://enoshima210.work/wp-content/uploads/2019/03/aka.jpg",
+            data: {
+                "Título Original": "赤ずきんダークサイド / Akazukin Dakku Saido",
+                "Título em Inglês": "The Dark Side of Red Riding Hood",
+                "Título PT-BR (Fan)": "O Lado Negro da Chapeuzinho Vermelho",
+                "Desenvolvedora": "CHARON (ねこふじかおる / Kaoru Nekofuji) — Studio Charon",
+                "Publicadora": "CHARON (autopublicado, freeware)",
+                "Engine": "RPG Maker 2000 (exige RTP)",
+                "Gêneros": "Terror psicológico, exploração, ADV, conto de fadas, ero-guro",
+                "Plataformas": "Windows PC (Win 7 64-bit). Android via EasyRPG Player / JoiPlay",
+                "Lançamento": "19 de junho de 2013 (v1.02; arquivo atual v1.03, atualizado em 28/01/2015)",
+                "Duração": "Menos de 5 min por rota (6 finais)",
+                "Classificação": "15+ (Freem!, por 'Sexual/Violence') / 18+ (Wiki RPG Maker)",
+                "Arquivo": "akads.zip — 41.980 KB"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Premissa" },
+            { id: "finais", text: "2. Rotas e Finais" },
+            { id: "gameplay", text: "3. Características e Cobertura" },
+            { id: "requisitos", text: "4. Requisitos, Mobile e Ports" },
+            { id: "galeria", text: "5. Galeria de Imagens" },
+            { id: "links", text: "6. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página Oficial do Jogo",
+                    url: "https://enoshima210.work/aka/"
+                },
+                {
+                    label: "Post Original de Lançamento",
+                    url: "https://enoshima210.work/2013/06/19/aka/"
+                },
+                {
+                    label: "Site do Estúdio CHARON",
+                    url: "https://enoshima210.work/"
+                },
+                {
+                    label: "Diretrizes de Streaming (Liberado / Monetização OK)",
+                    url: "https://enoshima210.work/guide/"
+                },
+                {
+                    label: "TV Tropes",
+                    url: "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheDarkSideOfRedRidingHood"
+                },
+                {
+                    label: "Wiki RPG Maker",
+                    url: "https://rpgmaker.fandom.com/wiki/The_Dark_Side_of_Red_Riding_Hood"
+                },
+                {
+                    label: "Wiki RPG Maker Encyclopedia",
+                    url: "https://rme.fandom.com/wiki/The_Dark_Side_of_Red_Riding_Hood"
+                },
+                {
+                    label: "Nepchan (15+)",
+                    url: "https://nepchan.org/r829"
+                },
+                {
+                    label: "IMDb",
+                    url: "https://www.imdb.com/title/tt14615378/"
+                },
+                {
+                    label: "IGN",
+                    url: "https://www.ign.com/games/the-dark-side-of-red-riding-hood-akazukin-dakku-saido"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — Página Oficial do Jogo (JP)",
+                    url: "https://www.freem.ne.jp/win/game/5169",
+                    details: "Versão oficial gratuita v1.03 (akads.zip — ~42 MB)"
+                },
+                {
+                    label: "Download Direto Windows (ZIP Oficial Freem!)",
+                    url: "https://www.freem.ne.jp/dl/win/5169",
+                    details: "Arquivo oficial em japonês"
+                },
+                {
+                    label: "Tradução Inglês por Terriball (Patch Oficial de Fã)",
+                    url: "http://terriball-tl.tumblr.com/post/102931643559/the-dark-side-of-red-riding-hood",
+                    details: "Post original no Tumblr com o patch EN"
+                },
+                {
+                    label: "Internet Archive — Versão EN Já Montada (.7z — 16,3 MB)",
+                    url: "https://archive.org/download/the-dark-side-of-red-riding-hood-eng/The%20Dark%20Side%20of%20Red%20Riding%20Hood%20%5BEng%5D.7z",
+                    details: "Download direto pronto para jogar em inglês"
+                },
+                {
+                    label: "Internet Archive — Página do Item (EN)",
+                    url: "https://archive.org/details/the-dark-side-of-red-riding-hood-eng",
+                    details: "Arquivamento e preservação"
+                },
+                {
+                    label: "Internet Archive — Torrent (EN)",
+                    url: "https://archive.org/download/the-dark-side-of-red-riding-hood-eng/the-dark-side-of-red-riding-hood-eng_archive.torrent",
+                    details: "Arquivo .torrent da versão em inglês"
+                },
+                {
+                    label: "Tradução PT-BR — Post Original Zero Corpse (por Mei)",
+                    url: "https://www.zerocorpse.com.br/2014/12/o-lado-negro-da-chapeuzinho-vermelho.html",
+                    details: "Abra no navegador para copiar os links de MediaFire no corpo do post"
+                },
+                {
+                    label: "Busca Zero Corpse (PT-BR)",
+                    url: "https://www.zerocorpse.com.br/search?q=chapeuzinho",
+                    details: "Pesquisa direta no blog Zero Corpse"
+                },
+                {
+                    label: "Espelho PT-BR — Vício de RPG",
+                    url: "http://vicioderpg.blogspot.com/2015/05/o-lado-negro-da-chapeuzinho-vermelho.html",
+                    details: "Republicação alternativa da tradução PT-BR"
+                },
+                {
+                    label: "Espelho PT-BR — Steam Portugal",
+                    url: "https://steamportugal.blogspot.com/2017/08/pc-o-lado-negro-da-chapeuzinho-vermelho.html",
+                    details: "Republicação alternativa da tradução PT-BR"
+                },
+                {
+                    label: "Espelho PT-BR — Maker Gamers RPG",
+                    url: "http://makergamersrpg.blogspot.com/2015/01/o-lado-negro-da-chapeuzinho-vermelho.html",
+                    details: "Republicação alternativa da tradução PT-BR"
+                },
+                {
+                    label: "Espelho PT-BR — Pixel TV Super Jogos Grátis",
+                    url: "http://pixeltvsuperjogosgratis.blogspot.com/2016/10/o-lado-negro-da-chapeuzinho-vermelho.html",
+                    details: "Republicação alternativa da tradução PT-BR"
+                },
+                {
+                    label: "Port Comunitário Nintendo 3DS (QR Code - Reddit)",
+                    url: "https://www.reddit.com/r/3dsqrcodes/comments/1lcjchf/the_dark_side_of_red_riding_hood_charon/",
+                    details: "Port não oficial para Nintendo 3DS via QR code"
+                }
+            ],
+            installation: {
+                title: "Como Instalar e Rodar (Windows, Android e 3DS)",
+                steps: [
+                    "PC (Windows): Baixe o ZIP oficial ou a versão traduzida, extraia para uma pasta própria e certifique-se de ter o RTP do RPG Maker 2000 instalado (ou utilize o EasyRPG Player dentro da pasta).",
+                    "Tradução PT-BR (Zero Corpse): Abra o post original no navegador para visualizar o corpo da página e copiar manualmente os links do MediaFire (ou utilize um dos espelhos listados).",
+                    "Android / Celular: Não existe APK oficial. Para jogar no Android, instale o aplicativo gratuito EasyRPG Player (recomendado para RPG Maker 2000/2003) ou o JoiPlay (com plugin RPG Maker) e abra a pasta extraída do jogo.",
+                    "Nintendo 3DS: Existe um port comunitário instalável via QR code disponível através do link do Reddit na seção de arquivos."
+                ]
+            }
+        },
+        content: `
+            <div style="background-color: #331111; border-left: 4px solid #ff4444; padding: 12px; margin-bottom: 20px; border-radius: 4px;">
+                <p style="margin: 0; color: #ff8888;"><strong>AVISO DE CONTEÚDO (15+ / 18+):</strong> Este jogo apresenta cenas perturbadoras de ero-guro, violência extrema, assassinato, canibalismo, tráfico humano e violência sexual. Discrição estritamente recomendada.</p>
+            </div>
+
+            <p><strong>The Dark Side of Red Riding Hood</strong> (<em>赤ずきんダークサイド / Akazukin Dakku Saido</em>), conhecido no Brasil pela tradução de fãs como <em>O Lado Negro da Chapeuzinho Vermelho</em>, é um jogo indie gratuito de terror psicológico e exploração desenvolvido por <strong>Kaoru Nekofuji</strong> do estúdio japonês <strong>CHARON</strong> no <em>RPG Maker 2000</em>. Lançado originalmente em junho de 2013, inaugurou a famosa linha "Dark Side" do estúdio.</p>
+
+            <h2 id="sinopse">Sinopse e Premissa</h2>
+            <p>Chapeuzinho é encarregada por sua mãe de levar vinho e um bolo para sua avó doente, recebendo apenas uma instrução rigorosa: <em>"não saia do caminho"</em>. Ao longo da trilha pela floresta, cinco bifurcações surgem diante da garota — e cada desvio do trajeto principal conduz a um destino macabro distinto.</p>
+
+            <h2 id="finais">Rotas e Finais</h2>
+            <p>O título possui 6 finais ao todo (com rotas curtas de menos de 5 minutos cada), onde praticamente todas as escolhas alternativas resultam em tragédias:</p>
+            <ul>
+                <li><strong>Good Girl (Final Tranquilo):</strong> O único desfecho seguro, obtido ao seguir estritamente reto sem ceder a nenhum desvio no caminho.</li>
+                <li><strong>Desvios Sombrios (5 Finais Ruins):</strong> Assassinato da avó a machado por ordem da própria mãe; morte por inanição perdida na floresta; abuso e escravidão sexual pelo Caçador (revelado como lobo/homem-lobo); canibalismo praticado pela avó; e tráfico humano (onde a mãe vende a própria filha).</li>
+            </ul>
+
+            <h2 id="gameplay">Características e Cobertura</h2>
+            <ul>
+                <li><strong>Protagonista Muda:</strong> Chapeuzinho não fala durante a jornada; em sua ficha de personagem, sua habilidade especial é listada simplesmente como <em>"Silêncio"</em>.</li>
+                <li><strong>Legado e Material Extra:</strong> O jogo conta com artbook oficial comercializado no BOOTH e deu origem à continuação espiritual <em>The Dark Side of Hansel and Gretel</em>.</li>
+                <li><strong>Contato Oficial:</strong> O desenvolvedor disponibiliza o e-mail <code>charon.fuji@gmail.com</code> e autoriza livremente gameplays e transmissões monetizadas conforme as diretrizes do estúdio.</li>
+            </ul>
+
+            <h2 id="requisitos">Requisitos, Mobile e Ports</h2>
+            <ul>
+                <li><strong>Sistema Operacional:</strong> Windows PC (registrado oficialmente para Windows 7 64-bit, compatível com versões superiores).</li>
+                <li><strong>Dependência:</strong> Desenvolvido no <em>RPG Maker 2000</em>, exigindo a instalação do RTP correspondente para execução nativa no Windows.</li>
+                <li><strong>Portabilidade:</strong> Totalmente compatível com dispositivos Android via <em>EasyRPG Player</em> ou <em>JoiPlay</em>, além de contar com um port não oficial criado pela comunidade para Nintendo 3DS.</li>
+            </ul>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://archive.org/download/the-dark-side-of-red-riding-hood-eng/Title.png" alt="Tela de Título" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/03/cg1-8.jpg" alt="CG Oficial 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/03/cg2-8.jpg" alt="CG Oficial 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2019/03/cg3-5.jpg" alt="CG Oficial 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/5169/w500/h0/mratio/ejpg/" alt="Screenshot Freem 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/5169_2/w500/h0/mratio/ejpg/" alt="Screenshot Freem 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/5169_3/w500/h0/mratio/ejpg/" alt="Screenshot Freem 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/5169_4/w500/h0/mratio/ejpg/" alt="Screenshot Freem 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://fpiccdn.com/5169_5/w500/h0/mratio/ejpg/" alt="Screenshot Freem 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/rpgmaker/images/e/e5/Maxresdefault.jpg" alt="Cena do Final do Machado" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/rpgmaker/images/3/31/Sjd.PNG" alt="Cena do Caçador" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.wikia.nocookie.net/rpgmaker/images/c/c5/Tumblr_nfbd4rUifH1txyov5o3_400.png" alt="Cena da Avó Canibal" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://static.tvtropes.org/pmwiki/pub/images/charon_dark_red.png" alt="Capa TV Tropes" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links oficiais e downloads</h2>
+            <p>Consulte a página oficial da CHARON, os downloads gratuitos no Freem!, a versão em inglês no Internet Archive, os links da tradução em PT-BR pela Zero Corpse e o port para 3DS na seção acima.</p>
+        `
+    },
     "trainwreck": {
         title: "Trainwreck",
         categories: ["Visual Novel", "Indie", "Slice of Life", "Drama"],
