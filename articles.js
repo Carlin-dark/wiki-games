@@ -12321,670 +12321,1229 @@ const articlesDatabase = {
             <p>Consulte a página oficial da CHARON, os downloads gratuitos no Freem!, a versão em inglês no Internet Archive, os links da tradução em PT-BR pela Zero Corpse e o port para 3DS na seção acima.</p>
         `
     },
-    {
-"yanderella": {
-  title: "Yanderella (ヤンデレラ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial (PV embutido)", url: "http://nekocharon.web.fc2.com/yandere.html" }],
-  categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Romance", "Gratuito para Jogar", "Indie"],
-  summary: "Yatarou reencontra a amiga de infância Hinata, que voltou à cidade, e o triângulo amoroso com Honoka descamba para ciúme, loucura e homicídio. Um dos títulos mais famosos e traduzidos da CHARON; só existe um final bom entre muitos ruins.",
-  infobox: {
-    image: "https://t.vndb.org/cv/80/89180.jpg",
-    data: {
-      "Título Original": "ヤンデレラ / Yanderera",
-      "Desenvolvedora": "CHARON (ねこふじかおる)",
-      "Publicadora": "CHARON (freeware) · Zero Corpse (PT-BR)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, terror, yandere, romance",
-      "Plataformas": "Windows PC · Android via JoiPlay",
-      "Lançamento": "29/08/2013 (PT-BR: 07/11/2014)",
-      "Duração": "~1h30",
-      "Classificação": "15+ (VNDB/Freem!)",
-      "Nota": "5,78/10 (630 votos, VNDB — rank 587)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com/yandere.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/5477" },
-      { label: "DLsite (versão paga com bônus)", url: "https://www.dlsite.com/home/dlaf/=/link/work/aid/vndb/id/RJ374807.html" },
-      { label: "VNDB (v16320)", url: "https://vndb.org/v16320" },
-      { label: "Página Zero Corpse (PT-BR)", url: "https://www.zerocorpse.com.br/" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial (~gratuito)", url: "https://www.freem.ne.jp/win/game/5477", details: "Versão oficial japonesa" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial em português" },
-      { label: "Mirror agregador", url: "https://indieappsgames.com/", details: "Espelho alternativo Windows" }
-    ]
-  },
-  content: "<p><strong>Yanderella</strong> é o título que consolidou a fórmula CHARON: triângulo amoroso + yandere + finais brutais. Yatarou, Honoka e Hinata eram amigos na infância; o retorno de Hinata reacende promessas antigas e o ciúme de Honoka. Escolhas levam a castração, homicídio e loops temporais. Possui continuação direta (<em>Yanderella Death Harem</em>, 2019) e fandisc.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/93/77293.jpg\"><img src=\"https://t.vndb.org/sf/95/77295.jpg\"><img src=\"https://t.vndb.org/sf/96/77296.jpg\"><img src=\"https://t.vndb.org/sf/99/77299.jpg\"><img src=\"https://t.vndb.org/sf/00/77300.jpg\"></p>"
-},
+    "yanderella": {
+        title: "Yanderella (ヤンデレラ)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial (PV embutido)",
+                url: "http://nekocharon.web.fc2.com/yandere.html"
+            }
+        ],
+        categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Romance", "Gratuito para Jogar", "Indie"],
+        summary: "Yatarou reencontra a amiga de infância Hinata, que voltou à cidade, e o triângulo amoroso com Honoka descamba para ciúme, loucura e homicídio. Um dos títulos mais famosos e traduzidos da CHARON; só existe um final bom entre muitos ruins.",
+        infobox: {
+            image: "https://t.vndb.org/cv/80/89180.jpg",
+            data: {
+                "Título Original": "ヤンデレラ / Yanderera",
+                "Desenvolvedora": "CHARON (ねこふじかおる)",
+                "Publicadora": "CHARON (freeware) · Zero Corpse (PT-BR)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, terror, yandere, romance",
+                "Plataformas": "Windows PC · Android via JoiPlay",
+                "Lançamento": "29/08/2013 (PT-BR: 07/11/2014)",
+                "Duração": "~1h30",
+                "Classificação": "15+ (VNDB/Freem!)",
+                "Nota": "5,78/10 (630 votos, VNDB — rank 587)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com/yandere.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/5477"
+                },
+                {
+                    label: "DLsite (versão paga com bônus)",
+                    url: "https://www.dlsite.com/home/dlaf/=/link/work/aid/vndb/id/RJ374807.html"
+                },
+                {
+                    label: "VNDB (v16320)",
+                    url: "https://vndb.org/v16320"
+                },
+                {
+                    label: "Página Zero Corpse (PT-BR)",
+                    url: "https://www.zerocorpse.com.br/"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial (~gratuito)",
+                    url: "https://www.freem.ne.jp/win/game/5477",
+                    details: "Versão oficial japonesa"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial em português"
+                },
+                {
+                    label: "Mirror agregador",
+                    url: "https://indieappsgames.com/",
+                    details: "Espelho alternativo Windows"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Execute o arquivo executável para iniciar (no Android, utilize o emulador JoiPlay)."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Yanderella</strong> é o título que consolidou a fórmula CHARON: triângulo amoroso + yandere + finais brutais. Yatarou, Honoka e Hinata eram amigos na infância; o retorno de Hinata reacende promessas antigas e o ciúme de Honoka. Escolhas levam a castração, homicídio e loops temporais. Possui continuação direta (<em>Yanderella Death Harem</em>, 2019) e fandisc.</p>
 
-"mix-ore": {
-  title: "Mix Ore (みっくすおれ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial (PV embutido)", url: "http://nekocharon.web.fc2.com/mixore.html" }],
-  categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Amnésia", "Gratuito para Jogar", "Indie"],
-  summary: "Kantarou acorda num hospital sem memórias após um acidente. A narrativa se ramifica em rotas episódicas envolvendo quatro garotas com nomes de bebidas (Café au Lait, Ichigo Ore, Milch Ore, Cocoa Ore) — chantagem, perseguição, irmã incestuosa e só finais ruins. Base de toda a lore posterior do estúdio.",
-  infobox: {
-    image: "https://t.vndb.org/cv/99/23099.jpg",
-    data: {
-      "Título Original": "みっくすおれ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · Zero Corpse (PT-BR) · YANASE GAMES (remake mobile)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, terror, yandere, amnésia, antologia",
-      "Plataformas": "Windows PC · Android/iOS (Yandere Collection)",
-      "Lançamento": "08/06/2013 (PT-BR: 21/11/2014)",
-      "Duração": "~1h30",
-      "Classificação": "12+ (relançamento) / 15+ original",
-      "Nota": "5,93/10 (313 votos, VNDB — rank 1112)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com/mixore.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/5132" },
-      { label: "Yandere Collection — Google Play", url: "https://play.google.com/store/apps/details?id=com.charon" },
-      { label: "Yandere Collection — App Store", url: "https://apps.apple.com/app/id1610916719" },
-      { label: "VNDB (v16479)", url: "https://vndb.org/v16479" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/5132", details: "Versão oficial japonesa" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" },
-      { label: "Fandisc: Nagisa Judgement (2025)", url: "https://fantia.jp/posts/292213", details: "Exclusivo para apoiadores (Fantia/FANBOX/Ci-en)" }
-    ]
-  },
-  content: "<p><strong>Mix Ore</strong> é o pilar da "CHARON Universe": todos os títulos posteriores reaproveitam suas personagens (Nagisa, Ayano, Rikana, Sanae). Estrutura antológica com seleção de cenário, mapa navegável e sistema de checkpoints. Recebeu <em>Overnight Tea</em> (2022) como sequência direta e <em>Nagisa Judgement</em> (2025) como fandisc.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/07/166107.jpg\"><img src=\"https://t.vndb.org/sf/08/166108.jpg\"><img src=\"https://t.vndb.org/sf/09/166109.jpg\"><img src=\"https://t.vndb.org/sf/10/166110.jpg\"><img src=\"https://t.vndb.org/sf/11/166111.jpg\"></p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/93/77293.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/95/77295.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/96/77296.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/99/77299.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/00/77300.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"mikoto-nikki": {
-  title: "Mikoto Nikki (みことにっき / O Diário da Mikoto)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2013/05/28/%E3%81%BF%E3%81%93%E3%81%A8%E3%81%AB%E3%81%A3%E3%81%8D/" }],
-  categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Suspense", "Gratuito para Jogar", "Indie"],
-  summary: "Matarou confessa para a veterana Mikoto e é correspondido. Ao visitar a casa dela, descobre aos poucos o passado sombrio da garota — violência doméstica, sequestro e homicídio. Primeiro jogo comercial da CHARON e origem da personagem mais reutilizada do estúdio.",
-  infobox: {
-    image: "https://t.vndb.org/cv/29/29529.jpg",
-    data: {
-      "Título Original": "みことにっき",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · Zero Corpse (PT-BR)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, terror, suspense, yandere",
-      "Plataformas": "Windows PC",
-      "Lançamento": "28/05/2013 (PT-BR: 11/07/2014)",
-      "Duração": "~42 min",
-      "Classificação": "12+",
-      "Nota": "6,08/10 (332 votos, VNDB — rank 1063)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2013/05/28/%E3%81%BF%E3%81%93%E3%81%A8%E3%81%AB%E3%81%A3%E3%81%8D/" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/5101" },
-      { label: "VNDB (v19470)", url: "https://vndb.org/v19470" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/5101", details: "Versão oficial japonesa" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" },
-      { label: "Fandisc: Mikoto Memory (2024)", url: "https://enoshima210.work/", details: "Continuação comercial" }
-    ]
-  },
-  content: "<p><strong>Mikoto Nikki</strong> é o primeiro título comercial do estúdio e inaugurou o esquema de nomes masculinos terminados em "-rou". Mikoto aparece depois em <em>Full Bokko Youchien</em>, <em>Saikoro Psycho</em> e <em>Mikoto Memory</em>. Curiosamente é um dos poucos jogos CHARON com "apenas um final bom".</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/67/95467.jpg\"><img src=\"https://t.vndb.org/sf/68/95468.jpg\"></p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
 
-"makoto-mobius": {
-  title: "Makoto Mobius (まことメビウス)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2013/07/30/mm/" }],
-  categories: ["ADV", "RPG Maker", "Terror", "Loop Temporal", "Utsuge", "Gratuito para Jogar", "Indie"],
-  summary: "Watarou e Makoto são colegas que nunca conversaram. Quando Makoto morre subitamente, Watarou usa a lenda urbana do "Mobius" para voltar no tempo e salvá-la — cada tentativa cobra um preço. Loop temporal deprimente, sem conteúdo sexual.",
-  infobox: {
-    image: "https://t.vndb.org/cv/40/32040.jpg",
-    data: {
-      "Título Original": "まことメビウス",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · Zero Corpse (PT-BR)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, terror, loop temporal, utsuge",
-      "Plataformas": "Windows PC",
-      "Lançamento": "30/07/2013 (PT-BR: 14/10/2016)",
-      "Duração": "~43 min",
-      "Classificação": "12+",
-      "Nota": "6,14/10 (229 votos, VNDB — rank 1442)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2013/07/30/mm/" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/5333" },
-      { label: "VNDB (v20909)", url: "https://vndb.org/v20909" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/5333", details: "Versão oficial japonesa" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" },
-      { label: "Spin-off: Makoto Ring of Fortune (TBA)", url: "https://vndb.org/v50515", details: "Em produção" }
-    ]
-  },
-  content: "<p><strong>Makoto Mobius</strong> introduz o tema de loop temporal que a CHARON retomaria em <em>Ake no Yosuga</em> (2026). Compartilha cenário com <em>Shihori Escape</em> e tem <em>Makoto Ring of Fortune</em> como derivado anunciado.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/76/102876.jpg\"><img src=\"https://t.vndb.org/sf/77/102877.jpg\"><img src=\"https://t.vndb.org/sf/78/102878.jpg\"><img src=\"https://t.vndb.org/sf/79/102879.jpg\"><img src=\"https://t.vndb.org/sf/80/102880.jpg\"><img src=\"https://t.vndb.org/sf/81/102881.jpg\"></p>"
-},
+    "mix-ore": {
+        title: "Mix Ore (みっくすおれ)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial (PV embutido)",
+                url: "http://nekocharon.web.fc2.com/mixore.html"
+            }
+        ],
+        categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Amnésia", "Gratuito para Jogar", "Indie"],
+        summary: "Kantarou acorda num hospital sem memórias após um acidente. A narrativa se ramifica em rotas episódicas envolvendo quatro garotas com nomes de bebidas (Café au Lait, Ichigo Ore, Milch Ore, Cocoa Ore) — chantagem, perseguição, irmã incestuosa e só finais ruins. Base de toda a lore posterior do estúdio.",
+        infobox: {
+            image: "https://t.vndb.org/cv/99/23099.jpg",
+            data: {
+                "Título Original": "みっくすおれ",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · Zero Corpse (PT-BR) · YANASE GAMES (remake mobile)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, terror, yandere, amnésia, antologia",
+                "Plataformas": "Windows PC · Android/iOS (Yandere Collection)",
+                "Lançamento": "08/06/2013 (PT-BR: 21/11/2014)",
+                "Duração": "~1h30",
+                "Classificação": "12+ (relançamento) / 15+ original",
+                "Nota": "5,93/10 (313 votos, VNDB — rank 1112)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com/mixore.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/5132"
+                },
+                {
+                    label: "Yandere Collection — Google Play",
+                    url: "https://play.google.com/store/apps/details?id=com.charon"
+                },
+                {
+                    label: "Yandere Collection — App Store",
+                    url: "https://apps.apple.com/app/id1610916719"
+                },
+                {
+                    label: "VNDB (v16479)",
+                    url: "https://vndb.org/v16479"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/5132",
+                    details: "Versão oficial japonesa"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                },
+                {
+                    label: "Fandisc: Nagisa Judgement (2025)",
+                    url: "https://fantia.jp/posts/292213",
+                    details: "Exclusivo para apoiadores (Fantia/FANBOX/Ci-en)"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Para dispositivos móveis, utilize a coletânea oficial 'Yandere Collection' disponível na Google Play e App Store."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Mix Ore</strong> é o pilar da "CHARON Universe": todos os títulos posteriores reaproveitam suas personagens (Nagisa, Ayano, Rikana, Sanae). Estrutura antológica com seleção de cenário, mapa navegável e sistema de checkpoints. Recebeu <em>Overnight Tea</em> (2022) como sequência direta e <em>Nagisa Judgement</em> (2025) como fandisc.</p>
 
-"menherafflesia": {
-  title: "Menherafflesia (メンヘラフレシア)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "http://nekocharon.web.fc2.com/menhera.html" }],
-  categories: ["ADV", "Terror", "Menhera", "Yandere", "Romance", "Gratuito para Jogar", "Indie"],
-  summary: "Itarou cultiva cinco "flores" — cinco garotas menhera, cada uma com um transtorno diferente. Quanto mais se aprofunda nas rotas, mais o terror psicológico, o suicídio e a tortura aparecem. Vencedor do prêmio de ouro do Freem! 2017 e base do remake comercial Flowering Abyss.",
-  infobox: {
-    image: "https://t.vndb.org/cv/75/153075.jpg",
-    data: {
-      "Título Original": "メンヘラフレシア",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, terror psicológico, menhera, yandere",
-      "Plataformas": "Windows PC",
-      "Lançamento": "04/06/2017",
-      "Duração": "~5h",
-      "Classificação": "15+",
-      "Nota": "6,59/10 (177 votos, VNDB — rank 1833)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com/menhera.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/14968" },
-      { label: "DLsite (versão com bônus)", url: "https://www.dlsite.com/maniax/dlaf/=/link/work/aid/vndb/id/RJ374803.html" },
-      { label: "Remake comercial — página oficial", url: "https://enoshima210.work/mfa/" },
-      { label: "Remake — Steam", url: "https://store.steampowered.com/app/1549420/_/" },
-      { label: "VNDB (v22205)", url: "https://vndb.org/v22205" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/14968", details: "Versão oficial gratuita japonesa" },
-      { label: "Remake Flowering Abyss — Switch", url: "https://store-jp.nintendo.com/list/software/70010000049094.html", details: "Comercial, 2022" },
-      { label: "Remake — Android", url: "https://play.google.com/store/apps/details?id=com.MeLafresia", details: "App oficial pago" },
-      { label: "Remake — iOS", url: "https://apps.apple.com/us/app/id1561502579", details: "App oficial pago" },
-      { label: "Patch EN não oficial", url: "https://tico-tl.tumblr.com/", details: "Tico Translations" }
-    ]
-  },
-  content: "<p><strong>Menherafflesia</strong> é o título de maior prestígio da CHARON no freeware — e o único com remake completo em cinco plataformas. Cada rota gira em torno de uma "flor" (Matsurika, Ajisai, Ivy, Anemone, Suisen) e de sua patologia. O remake tem dublagem completa (Mai Nakahara, Yu Serizawa, Nene Momosuzu), gráficos refeitos, rota extra e música-tema de Rico Sasaki.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://enoshima210.work/wp-content/uploads/2021/03/1.jpg\"><img src=\"https://enoshima210.work/wp-content/uploads/2021/03/2.jpg\"><img src=\"https://enoshima210.work/wp-content/uploads/2021/03/3.jpg\"><img src=\"https://enoshima210.work/wp-content/uploads/2021/03/4.jpg\"><img src=\"https://t.vndb.org/sf/65/126865.jpg\"><img src=\"https://t.vndb.org/sf/66/126866.jpg\"></p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/07/166107.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/08/166108.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/09/166109.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/10/166110.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/11/166111.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"saikoro-psycho": {
-  title: "Saikoro Psycho / Dice Psycho (サイコロサイコ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial (PV embutido)", url: "https://enoshima210.work/2020/06/09/sc7/" }],
-  categories: ["ADV", "Terror", "Psicopata", "Romance", "Gratuito para Jogar", "Indie"],
-  summary: "Metarou convive com sete garotas literalmente chamadas "Saiko" (escritas com kanji diferentes), todas psicopatas. Beber, amar e sobreviver: 42 finais, muitos deles morte. Lançado em seis episódios e depois consolidado na Edição Completa; ganhou remake dublado (Seventh Heaven) e versão Switch.",
-  infobox: {
-    image: "https://t.vndb.org/cv/99/81999.jpg",
-    data: {
-      "Título Original": "サイコロサイコ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · PGN · Regista",
-      "Engine": "RPG Maker VX Ace / TyranoScript",
-      "Gêneros": "ADV, terror, psicopata, romance",
-      "Plataformas": "Windows PC · navegador · Switch · Steam",
-      "Lançamento": "28/08/2019 (Completa: 09/06/2020 · Seventh Heaven: 31/12/2022)",
-      "Duração": "~8h30 (42 finais)",
-      "Classificação": "15+ (PC) / 18+ (Switch)",
-      "Nota": "6,99/10 (162 votos, VNDB — rank 1994)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Página da Edição Completa", url: "https://enoshima210.work/2020/06/09/sc7/" },
-      { label: "Freem! — Edição Completa", url: "https://www.freem.ne.jp/win/game/23088" },
-      { label: "NovelGame — Edição Completa", url: "https://novelgame.jp/games/show/3431" },
-      { label: "Remake Seventh Heaven — página oficial", url: "https://enoshima210.work/saicosh/" },
-      { label: "Remake — Steam", url: "https://store.steampowered.com/app/1909880/" },
-      { label: "Remake — Switch", url: "https://store-jp.nintendo.com/list/software/70010000063023.html" },
-      { label: "Patch EN não oficial", url: "https://ijedi1234.itch.io/dice-psycho-english-patch" },
-      { label: "VNDB (v29067)", url: "https://vndb.org/v29067" }
-    ],
-    files: [
-      { label: "Freem! — Edição Completa (ZIP)", url: "https://www.freem.ne.jp/win/game/23088", details: "Versão oficial gratuita japonesa" },
-      { label: "Episódios individuais (Freem!)", url: "https://www.freem.ne.jp/win/game/21714", details: "1º ao 6º episódio disponíveis separadamente" },
-      { label: "Steam (chinês, pago)", url: "https://store.steampowered.com/app/1401220/" },
-      { label: "Fandiscs: Memento Mori / Promises / Miss Fortune", url: "https://vndb.org/v46151", details: "Conteúdo extra de apoiadores" }
-    ]
-  },
-  content: "<p><strong>Saikoro Psycho</strong> é o projeto mais ambicioso do freeware CHARON: 42 finais, sete protagonistas-homicidas, elenco de dubladoras famosas no remake (Atsumi Tanezaki, Kaori Mizuhashi, Shiori Izawa, Patra Suou). A página oficial declara R15 e 5–6h no remake. Recebeu três fandiscs e o spin-off <em>Kubitori Sarasa</em> compartilha personagens.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/35/149235.jpg\"><img src=\"https://t.vndb.org/sf/40/149240.jpg\"><img src=\"https://t.vndb.org/sf/41/149241.jpg\"><img src=\"https://t.vndb.org/sf/42/149242.jpg\"><img src=\"https://t.vndb.org/sf/67/149267.jpg\"><img src=\"https://t.vndb.org/sf/69/149269.jpg\"></p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
 
-"kubitori-sarasa": {
-  title: "Kubitori Sarasa (クビトリさらさ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2019/03/27/sarasa/" }],
-  categories: ["ADV", "Terror", "Folclore", "Yokai", "Gratuito para Jogar", "Indie"],
-  summary: "Perdido numa nevasca, um homem é salvo por uma bela mulher e passa a noite na cabana dela. Atacar ou ser atacado? Uma noite com uma youkai decapitadora. Curto, brutal, só finais ruins.",
-  infobox: {
-    image: "https://t.vndb.org/cv/99/49899.jpg",
-    data: {
-      "Título Original": "クビトリさらさ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON",
-      "Engine": "RPG Maker",
-      "Gêneros": "ADV, terror folclórico, youkai",
-      "Plataformas": "Windows PC",
-      "Lançamento": "27/03/2019 (PT-BR: 07/01/2025)",
-      "Duração": "~22 min",
-      "Classificação": "12+ (patch PT-BR) / 15+",
-      "Nota": "5,35/10 (85 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2019/03/27/sarasa/" },
-      { label: "VNDB (v32155)", url: "https://vndb.org/v32155" }
-    ],
-    files: [
-      { label: "Patch PT-BR (não oficial, 2025)", url: "https://vndb.org/r130804", details: "Tradução em português" },
-      { label: "Patch EN (White Novels)", url: "https://vndb.org/r88629", details: "Tradução em inglês" }
-    ]
-  },
-  content: "<p><strong>Kubitori Sarasa</strong> bebe do folclore japonês de decapitação (kubitori) e é um dos títulos mais curtos do estúdio. Compartilha personagens com <em>Saikoro Psycho</em> e <em>Yona Yona</em>.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/32/177732.jpg\"><img src=\"https://t.vndb.org/sf/33/177733.jpg\"><img src=\"https://t.vndb.org/sf/34/177734.jpg\"><img src=\"https://t.vndb.org/sf/35/177735.jpg\"><img src=\"https://t.vndb.org/sf/36/177736.jpg\"><img src=\"https://t.vndb.org/sf/37/177737.jpg\"><img src=\"https://t.vndb.org/sf/38/177738.jpg\"></p>"
-},
+    "mikoto-nikki": {
+        title: "Mikoto Nikki (みことにっき / O Diário da Mikoto)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "https://enoshima210.work/2013/05/28/%E3%81%BF%E3%81%93%E3%81%A8%E3%81%AB%E3%81%A3%E3%81%8D/"
+            }
+        ],
+        categories: ["ADV", "RPG Maker", "Terror", "Yandere", "Suspense", "Gratuito para Jogar", "Indie"],
+        summary: "Matarou confessa para a veterana Mikoto e é correspondido. Ao visitar a casa dela, descobre aos poucos o passado sombrio da garota — violência doméstica, sequestro e homicídio. Primeiro jogo comercial da CHARON e origem da personagem mais reutilizada do estúdio.",
+        infobox: {
+            image: "https://t.vndb.org/cv/29/29529.jpg",
+            data: {
+                "Título Original": "みことにっき",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · Zero Corpse (PT-BR)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, terror, suspense, yandere",
+                "Plataformas": "Windows PC",
+                "Lançamento": "28/05/2013 (PT-BR: 11/07/2014)",
+                "Duração": "~42 min",
+                "Classificação": "12+",
+                "Nota": "6,08/10 (332 votos, VNDB — rank 1063)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "https://enoshima210.work/2013/05/28/%E3%81%BF%E3%81%93%E3%81%A8%E3%81%AB%E3%81%A3%E3%81%8D/"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/5101"
+                },
+                {
+                    label: "VNDB (v19470)",
+                    url: "https://vndb.org/v19470"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/5101",
+                    details: "Versão oficial japonesa"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                },
+                {
+                    label: "Fandisc: Mikoto Memory (2024)",
+                    url: "https://enoshima210.work/",
+                    details: "Continuação comercial"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Execute o arquivo executável para jogar."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Mikoto Nikki</strong> é o primeiro título comercial do estúdio e inaugurou o esquema de nomes masculinos terminados em "-rou". Mikoto aparece depois em <em>Full Bokko Youchien</em>, <em>Saikoro Psycho</em> e <em>Mikoto Memory</em>. Curiosamente é um dos poucos jogos CHARON com "apenas um final bom".</p>
 
-"traumermaid": {
-  title: "Traumermaid (トラウマーメイド)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial (PV embutido)", url: "https://enoshima210.work/2020/03/03/tm/" }],
-  categories: ["ADV", "Terror", "Sereia", "Triângulo Amoroso", "Gratuito para Jogar", "Indie"],
-  summary: "Kotarou volta à cidade litorânea natal e reencontra duas amigas de infância: Hinata, tímida como sereia, e Tsubasa, dominadora como princesa. Escolher uma significa afogar a outra num triângulo amoroso distorcido.",
-  infobox: {
-    image: "https://t.vndb.org/cv/88/107788.jpg",
-    data: {
-      "Título Original": "トラウマーメイド",
-      "Desenvolvedora": "CHARON & cream△",
-      "Publicadora": "CHARON · MediBang · PGN",
-      "Engine": "RPG Maker",
-      "Gêneros": "ADV, terror, conto de fadas, triângulo amoroso",
-      "Plataformas": "Windows PC · Steam",
-      "Lançamento": "15/04/2020 (Steam: 09/02/2021)",
-      "Duração": "~3h38",
-      "Classificação": "12+ (grátis) / 15+ (versão paga)",
-      "Nota": "6,45/10 (40 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2020/03/03/tm/" },
-      { label: "Freem! (versão gratuita)", url: "https://www.freem.ne.jp/win/game/22562" },
-      { label: "Steam (versão paga)", url: "https://store.steampowered.com/app/1388510/" },
-      { label: "DLsite (bônus CHARON)", url: "https://www.dlsite.com/maniax/dlaf/=/link/work/aid/vndb/id/RJ284200.html" },
-      { label: "BOOTH (bônus cream△)", url: "https://booth.pm/en/items/1970244" },
-      { label: "VNDB (v30364)", url: "https://vndb.org/v30364" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial gratuito", url: "https://www.freem.ne.jp/win/game/22562", details: "Versão japonesa gratuita" },
-      { label: "Patch EN (MTL)", url: "https://ijedi1234.itch.io/traumermaid-english-patch", details: "Tradução automática" }
-    ]
-  },
-  content: "<p><strong>Traumermaid</strong> foi produzido em colaboração com o círculo cream△ e tem rotas escritas por duas autoras diferentes. Mistura conto de fadas (A Pequena Sereia) com yandere e morte inevitável de heroína.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/91/188691.jpg\"><img src=\"https://t.vndb.org/sf/01/188701.jpg\"><img src=\"https://t.vndb.org/sf/02/188702.jpg\"></p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/67/95467.jpg" alt="Screenshot 1" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/68/95468.jpg" alt="Screenshot 2" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"utsuro-nikki": {
-  title: "Utsuro Nikki / Utsuro's Diary (うつろにっき)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://nekocharon.jp/uturo.html" }],
-  categories: ["ADV", "Mobile", "Terror", "Yandere", "Diário", "Gratuito para Jogar", "Indie"],
-  summary: "Hatarou tem namorada e é um aluno popular. A namorada Utsuro propõe um diário trocado — e o menor dos gatilhos basta para começar o pesadelo. Estrutura vertical, dezenas de finais, sistema de datas. Primeiro sucesso mobile da CHARON (26/04/2019), com dublagem de Haato Akai, Matsuri Natsuiro e Ruri Asano.",
-  infobox: {
-    image: "https://t.vndb.org/cv/38/47238.jpg",
-    data: {
-      "Título Original": "うつろにっき",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · YANASE GAMES",
-      "Engine": "Engine própria (mobile)",
-      "Gêneros": "ADV, terror, yandere, diário",
-      "Plataformas": "Android · iOS",
-      "Lançamento": "26/04/2019 (versão completa: 25/07/2024)",
-      "Duração": "~1h45",
-      "Classificação": "12+",
-      "Nota": "5,94/10 (56 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Página oficial", url: "https://nekocharon.jp/uturo.html" },
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.Uturo" },
-      { label: "App Store", url: "https://apps.apple.com/app/id1459925714" },
-      { label: "VNDB (v30946)", url: "https://vndb.org/v30946" }
-    ],
-    files: [
-      { label: "Google Play — APK oficial", url: "https://play.google.com/store/apps/details?id=com.Uturo", details: "Versão completa gratuita com anúncios" },
-      { label: "App Store", url: "https://apps.apple.com/app/id1459925714", details: "iOS" }
-    ]
-  },
-  content: "<p><strong>Utsuro Nikki</strong> é o único título principal da CHARON desenhado para celular na vertical. Tem microtransações, galeria desbloqueável e dezenas de finais. A versão "Loli Edition" (2020) adiciona rota extra. Spin-off: <em>Asami Escape</em>.</p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
 
-"kimi-to-boku-to-kireigoto": {
-  title: "Kimi to Boku to Kireigoto / You, Me and Empty Words (きみとぼくときれいごと)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "http://nekocharon.web.fc2.com/kimiboku.html" }],
-  categories: ["ADV", "NVL", "Drama", "Utsuge", "LGBTQ", "Gratuito para Jogar", "Indie"],
-  summary: "Shintarou e seu melhor amigo Akino. Sem heroínas, sem romance: só amizade, outono, traição e palavras vazias. Um dos títulos mais melancólicos do estúdio e o único com protagonista trans. Ganhou remaster comercial em 2026.",
-  infobox: {
-    image: "https://t.vndb.org/cv/66/22666.jpg",
-    data: {
-      "Título Original": "きみとぼくときれいごと",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · Zero Corpse (PT-BR)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, NVL, drama, utsuge, LGBTQ",
-      "Plataformas": "Windows PC · Steam (remaster)",
-      "Lançamento": "28/05/2014 (PT-BR: 09/09/2016 · Remaster: 12/11/2026)",
-      "Duração": "~23 min",
-      "Classificação": "15+",
-      "Nota": "4,85/10 (176 votos, VNDB — rank 1843)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com/kimiboku.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/8418" },
-      { label: "Remaster 2026 — Steam", url: "https://store.steampowered.com/app/5341940/" },
-      { label: "VNDB (v16395)", url: "https://vndb.org/v16395" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/8418", details: "Versão japonesa gratuita" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" },
-      { label: "Sequências: Kakushigoto / Hitorigoto", url: "https://vndb.org/v24128", details: "2018 e 2021" }
-    ]
-  },
-  content: "<p><strong>Kimi to Boku to Kireigoto</strong> foge do padrão yandere: é drama puro sobre amizade masculina e identidade de gênero. Recebeu duas continuações (<em>Kakushigoto</em>, 2018; <em>Hitorigoto</em>, 2021) e remaster pago em 2026 com tradução automática em 5 idiomas.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/13/84913.jpg\"></p>"
-},
+    "makoto-mobius": {
+        title: "Makoto Mobius (まことメビウス)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "https://enoshima210.work/2013/07/30/mm/"
+            }
+        ],
+        categories: ["ADV", "RPG Maker", "Terror", "Loop Temporal", "Utsuge", "Gratuito para Jogar", "Indie"],
+        summary: "Watarou e Makoto são colegas que nunca conversaram. Quando Makoto morre subitamente, Watarou usa a lenda urbana do 'Mobius' para voltar no tempo e salvá-la — cada tentativa cobra um preço. Loop temporal deprimente, sem conteúdo sexual.",
+        infobox: {
+            image: "https://t.vndb.org/cv/40/32040.jpg",
+            data: {
+                "Título Original": "まことメビウス",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · Zero Corpse (PT-BR)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, terror, loop temporal, utsuge",
+                "Plataformas": "Windows PC",
+                "Lançamento": "30/07/2013 (PT-BR: 14/10/2016)",
+                "Duração": "~43 min",
+                "Classificação": "12+",
+                "Nota": "6,14/10 (229 votos, VNDB — rank 1442)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "https://enoshima210.work/2013/07/30/mm/"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/5333"
+                },
+                {
+                    label: "VNDB (v20909)",
+                    url: "https://vndb.org/v20909"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/5333",
+                    details: "Versão oficial japonesa"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                },
+                {
+                    label: "Spin-off: Makoto Ring of Fortune (TBA)",
+                    url: "https://vndb.org/v50515",
+                    details: "Em produção"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Execute o arquivo executável para jogar."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Makoto Mobius</strong> introduz o tema de loop temporal que a CHARON retomaria em <em>Ake no Yosuga</em> (2026). Compartilha cenário com <em>Shihori Escape</em> e tem <em>Makoto Ring of Fortune</em> como derivado anunciado.</p>
 
-"tsukimi-planet": {
-  title: "Tsukimi Planet (つきみぷらねっと / Planeta Tsukimi)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "http://nekocharon.web.fc2.com/tukimi.html" }],
-  categories: ["ADV", "Ficção Científica", "Utsuge", "Doença Terminal", "Gratuito para Jogar", "Indie"],
-  summary: "Utarou está em leito de morte e recebe a visita de Tsukimi, uma garota vinda da lua. É a história da última noite dele. 15 minutos, só finais ruins, alienígena + doença terminal.",
-  infobox: {
-    image: "https://t.vndb.org/cv/79/30879.jpg",
-    data: {
-      "Título Original": "つきみぷらねっと",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · Zero Corpse (PT-BR)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, ficção científica, utsuge",
-      "Plataformas": "Windows PC · Steam (remaster)",
-      "Lançamento": "16/11/2015 (PT-BR: 14/10/2016 · Remaster: 21/10/2026)",
-      "Duração": "~15 min",
-      "Classificação": "15+",
-      "Nota": "5,61/10 (178 votos, VNDB — rank 1825)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com/tukimi.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/10507" },
-      { label: "Remaster 2026 — Steam", url: "https://store.steampowered.com/app/5341350/" },
-      { label: "VNDB (v18757)", url: "https://vndb.org/v18757" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/10507", details: "Versão japonesa gratuita" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" }
-    ]
-  },
-  content: "<p><strong>Tsukimi Planet</strong> é o embrião temático de <em>Shitsu Rakuen Karuta</em> (2024) e <em>Kaleido Stella</em>. Curtíssimo, melancólico, com final obrigatoriamente ruim.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/28/109728.jpg\"><img src=\"https://t.vndb.org/sf/29/109729.jpg\"><img src=\"https://t.vndb.org/sf/30/109730.jpg\"></p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/76/102876.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/77/102877.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/78/102878.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/79/102879.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/80/102880.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/81/102881.jpg" alt="Screenshot 6" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"full-bokko-youchien": {
-  title: "Full Bokko Youchien / Jardim de Infância Bokko (フルボッコようちえん)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "http://nekocharon.web.fc2.com//fullbokko.html" }],
-  categories: ["ADV", "Comédia Negra", "Infantil", "Bullying", "Gratuito para Jogar", "Indie"],
-  summary: "Mitarou só tem uma amiga no jardim de infância: Kotomi. Ela é uma tsundere violenta e o resto da turma o persegue. Comédia negra infantil com sangue e homicídio. Tem versão em inglês oficial e remake remaster.",
-  infobox: {
-    image: "https://t.vndb.org/cv/22/153122.jpg",
-    data: {
-      "Título Original": "フルボッコようちえん",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · RPGVeir (EN)",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, comédia negra, bullying",
-      "Plataformas": "Windows PC · Steam (remaster)",
-      "Lançamento": "01/04/2017 (PT-BR: 16/03/2019 · Remaster: 12/2026)",
-      "Duração": "~25 min",
-      "Classificação": "15+",
-      "Nota": "5,20/10 (164 votos, VNDB — rank 1975)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.web.fc2.com//fullbokko.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/14467" },
-      { label: "Versão EN oficial (itch.io)", url: "https://rpgveir.itch.io/full-bokko-youchien-english" },
-      { label: "Remaster — Steam", url: "https://store.steampowered.com/app/5356430/" },
-      { label: "VNDB (v22190)", url: "https://vndb.org/v22190" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/14467", details: "Versão japonesa gratuita" },
-      { label: "PT-BR (Zero Corpse)", url: "https://www.zerocorpse.com.br/", details: "Tradução não oficial" }
-    ]
-  },
-  content: "<p><strong>Full Bokko Youchien</strong> é prequel de <em>Mikoto Nikki</em> e tem Kotomi como heroína infantil. O remaster 2026 foi reunido no pacote <em>CHARON CLASSIC REMASTER COLLECTION Vol.1</em>.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/98/108098.jpg\"><img src=\"https://t.vndb.org/sf/99/108099.jpg\"><img src=\"https://t.vndb.org/sf/50/111750.jpg\"><img src=\"https://t.vndb.org/sf/51/111751.jpg\"></p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
 
-"kaleido-stella": {
-  title: "Kaleido Stella (万華鏡ステラ / KALEIDO STELLA)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "http://nekocharon.jp/kasutera.html" }],
-  categories: ["ADV", "Ficção Científica", "Apocalipse", "Alienígena", "Gratuito para Jogar", "Indie"],
-  summary: "Um alienígena destrói a vida pacífica de um grupo de jovens. Para proteger o planeta azul, é preciso lutar — e sacrificar. Primeiro CHARON lançado internacionalmente na Steam/itch.io com tradução oficial.",
-  infobox: {
-    image: "https://t.vndb.org/cv/25/83825.jpg",
-    data: {
-      "Título Original": "万華鏡ステラ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · MediBang",
-      "Engine": "RPG Maker VX Ace",
-      "Gêneros": "ADV, ficção científica, apocalipse",
-      "Plataformas": "Windows PC · Steam · itch.io",
-      "Lançamento": "21/12/2018 (Steam EN: 20/06/2019)",
-      "Duração": "~7h",
-      "Classificação": "Livre (All ages)",
-      "Nota": "6,93/10 (33 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "http://nekocharon.jp/kasutera.html" },
-      { label: "Freem! (download oficial)", url: "https://www.freem.ne.jp/win/game/19122" },
-      { label: "Steam (pago, EN)", url: "https://store.steampowered.com/app/1005890/" },
-      { label: "itch.io (MediBang)", url: "https://medibang.itch.io/kaleidostella" },
-      { label: "DLsite", url: "https://www.dlsite.com/home/dlaf/=/link/work/aid/vndb/id/RJ244023.html" },
-      { label: "VNDB (v25250)", url: "https://vndb.org/v25250" }
-    ],
-    files: [
-      { label: "Freem! — ZIP oficial", url: "https://www.freem.ne.jp/win/game/19122", details: "Versão japonesa gratuita" },
-      { label: "itch.io — versão EN oficial", url: "https://medibang.itch.io/kaleidostella", details: "DRM-free, pago" }
-    ]
-  },
-  content: "<p><strong>Kaleido Stella</strong> é o título mais "comercial" do freeware CHARON: ficção científica, dublagem, arte não-pixel e localização oficial em inglês pela MediBang. Compartilha personagens com <em>Tsukimi Planet</em>.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/50/121050.jpg\"><img src=\"https://t.vndb.org/sf/51/121051.jpg\"><img src=\"https://t.vndb.org/sf/52/121052.jpg\"><img src=\"https://t.vndb.org/sf/53/121053.jpg\"><img src=\"https://t.vndb.org/sf/54/121054.jpg\"></p>"
-},
+    "menherafflesia": {
+        title: "Menherafflesia (メンヘラフレシア)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "http://nekocharon.web.fc2.com/menhera.html"
+            }
+        ],
+        categories: ["ADV", "Terror", "Menhera", "Yandere", "Romance", "Gratuito para Jogar", "Indie"],
+        summary: "Itarou cultiva cinco 'flores' — cinco garotas menhera, cada uma com um transtorno diferente. Quanto mais se aprofunda nas rotas, mais o terror psicológico, o suicídio e a tortura aparecem. Vencedor do prêmio de ouro do Freem! 2017 e base do remake comercial Flowering Abyss.",
+        infobox: {
+            image: "https://t.vndb.org/cv/75/153075.jpg",
+            data: {
+                "Título Original": "メンヘラフレシア",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, terror psicológico, menhera, yandere",
+                "Plataformas": "Windows PC",
+                "Lançamento": "04/06/2017",
+                "Duração": "~5h",
+                "Classificação": "15+",
+                "Nota": "6,59/10 (177 votos, VNDB — rank 1833)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com/menhera.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/14968"
+                },
+                {
+                    label: "DLsite (versão com bônus)",
+                    url: "https://www.dlsite.com/maniax/dlaf/=/link/work/aid/vndb/id/RJ374803.html"
+                },
+                {
+                    label: "Remake comercial — página oficial",
+                    url: "https://enoshima210.work/mfa/"
+                },
+                {
+                    label: "Remake — Steam",
+                    url: "https://store.steampowered.com/app/1549420/_/"
+                },
+                {
+                    label: "VNDB (v22205)",
+                    url: "https://vndb.org/v22205"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/14968",
+                    details: "Versão oficial gratuita japonesa"
+                },
+                {
+                    label: "Remake Flowering Abyss — Switch",
+                    url: "https://store-jp.nintendo.com/list/software/70010000049094.html",
+                    details: "Comercial, 2022"
+                },
+                {
+                    label: "Remake — Android",
+                    url: "https://play.google.com/store/apps/details?id=com.MeLafresia",
+                    details: "App oficial pago"
+                },
+                {
+                    label: "Remake — iOS",
+                    url: "https://apps.apple.com/us/app/id1561502579",
+                    details: "App oficial pago"
+                },
+                {
+                    label: "Patch EN não oficial",
+                    url: "https://tico-tl.tumblr.com/",
+                    details: "Tico Translations"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Para a versão freeware de PC, baixe o arquivo pelo Freem!, extraia para uma pasta própria e instale o RTP do RPG Maker VX Ace.",
+                    "Para jogar em inglês, aplique o patch da Tico Translations sobre os arquivos originais.",
+                    "O remake comercial 'Flowering Abyss' está disponível nativamente para Steam, Nintendo Switch, Android e iOS."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Menherafflesia</strong> é o título de maior prestígio da CHARON no freeware — e o único com remake completo em cinco plataformas. Cada rota gira em torno de uma "flor" (Matsurika, Ajisai, Ivy, Anemone, Suisen) e de sua patologia. O remake tem dublagem completa (Mai Nakahara, Yu Serizawa, Nene Momosuzu), gráficos refeitos, rota extra e música-tema de Rico Sasaki.</p>
 
-"yumemi-melancholy": {
-  title: "Yumemi Melancholy (ゆめみメランコリイ / A Melancolia de Yumemi)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2019/02/05/yume/" }],
-  categories: ["ADV", "Terror", "Yandere", "Confinamento", "Canibalismo", "Gratuito para Jogar", "Indie"],
-  summary: "Uma garota estranha e perigosa "cuida" de você à força. Deixar que ela cuide ou resistir e fugir? Terror de confinamento com canibalismo e final bom inalcançável.",
-  infobox: {
-    image: "https://t.vndb.org/cv/84/48284.jpg",
-    data: {
-      "Título Original": "ゆめみメランコリイ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON",
-      "Engine": "RPG Maker",
-      "Gêneros": "ADV, terror, yandere, confinamento",
-      "Plataformas": "Windows PC",
-      "Lançamento": "05/02/2019 (PT-BR: 19/02/2024)",
-      "Duração": "~30 min",
-      "Classificação": "15+ (patch PT-BR)",
-      "Nota": "5,46/10 (153 votos, VNDB — rank 2093)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2019/02/05/yume/" },
-      { label: "VNDB (v31430)", url: "https://vndb.org/v31430" }
-    ],
-    files: [
-      { label: "Patch PT-BR (não oficial, 2024)", url: "https://vndb.org/r119502", details: "Tradução em português" },
-      { label: "Patch EN (não oficial)", url: "https://vndb.org/r80699", details: "Tico Translations" }
-    ]
-  },
-  content: "<p><strong>Yumemi Melancholy</strong> tem uma das heroínas mais icônicas do estúdio e é constantemente citado como porta de entrada para o gênero. Terror de confinamento doméstico com toques de canibalismo.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/43/150743.jpg\"><img src=\"https://t.vndb.org/sf/44/150744.jpg\"><img src=\"https://t.vndb.org/sf/45/150745.jpg\"><img src=\"https://t.vndb.org/sf/57/177757.jpg\"></p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://enoshima210.work/wp-content/uploads/2021/03/1.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2021/03/2.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2021/03/3.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://enoshima210.work/wp-content/uploads/2021/03/4.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/65/126865.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/66/126866.jpg" alt="Screenshot 6" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"vanilla": {
-  title: "Vanilla: Garden of Judgement (バニラ 審判の園 / VANILLA - GARDEN OF JUDGEMENT)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2018/08/10/vanilla/" }],
-  categories: ["ADV", "Fantasia", "Purgatório", "Amnésia", "Ero", "Indie"],
-  summary: "Blanco acorda sem memória num abismo e atravessa uma floresta até um campo de flores brancas, onde uma garota de branco o recebe: "Bem-vindo ao jardim branco; aqui todos são purificados dos pecados". No paraíso entre vida e morte, ele lembra aos poucos dos próprios crimes.",
-  infobox: {
-    image: "https://t.vndb.org/cv/12/82412.jpg",
-    data: {
-      "Título Original": "バニラ 審判の園",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON · MediBang",
-      "Engine": "RPG Maker",
-      "Gêneros": "ADV, fantasia, purgatório, amnésia",
-      "Plataformas": "Windows PC · Steam · itch.io",
-      "Lançamento": "10/08/2018 (versão completa: 19/10/2018)",
-      "Duração": "~2h38",
-      "Classificação": "15+",
-      "Nota": "6,74/10 (70 votos, VNDB — rank 4136)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2018/08/10/vanilla/" },
-      { label: "Freem! (demo)", url: "https://www.freem.ne.jp/win/game/18094" },
-      { label: "Steam", url: "https://store.steampowered.com/app/917690/" },
-      { label: "itch.io", url: "https://medibang.itch.io/vanilla-garden-of-judgement" },
-      { label: "DLsite", url: "https://www.dlsite.com/maniax/dlaf/=/link/work/aid/vndb/id/RJ232635.html" },
-      { label: "VNDB (v24127)", url: "https://vndb.org/v24127" }
-    ],
-    files: [
-      { label: "Freem! — versão trial", url: "https://www.freem.ne.jp/win/game/18094", details: "Demo gratuita" },
-      { label: "Steam — completa", url: "https://store.steampowered.com/app/917690/", details: "Pago, EN" }
-    ]
-  },
-  content: "<p><strong>Vanilla</strong> é o primeiro CHARON com tradução oficial em inglês e tem teor erótico leve (softcore). Temática de purgatório, pecado e redenção.</p><h2 id=\"galeria\">Galeria</h2><p><img src=\"https://t.vndb.org/sf/33/116333.jpg\"><img src=\"https://t.vndb.org/sf/34/116334.jpg\"><img src=\"https://t.vndb.org/sf/35/116335.jpg\"><img src=\"https://t.vndb.org/sf/36/116336.jpg\"><img src=\"https://t.vndb.org/sf/37/116337.jpg\"></p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais, o remake multiplataforma e os downloads na seção acima.</p>
+        `
+    },
 
-"paranoia": {
-  title: "PARANOIA (パラノイア)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://nekocharon.jp/parano.html" }],
-  categories: ["ADV", "Terror Psicológico", "Amizade", "Bullying", "Indie"],
-  summary: "Duas garotas inseparáveis desde sempre — até entrarem no ensino fundamental. A amizade é jogada de um lado para o outro pelo destino cruel. Obra de estreia real de Nekofuji, relançada em 2018 e depois base do universo de Menherafflesia.",
-  infobox: {
-    image: "https://t.vndb.org/cv/34/69234.jpg",
-    data: {
-      "Título Original": "パラノイア",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "CHARON",
-      "Engine": "RPG Maker",
-      "Gêneros": "ADV, terror psicológico, bullying",
-      "Plataformas": "Windows PC",
-      "Lançamento": "31/03/2018 (versão completa)",
-      "Duração": "< 2h",
-      "Classificação": "15+",
-      "Nota": "6,75/10 (4 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://nekocharon.jp/parano.html" },
-      { label: "VNDB (v46150)", url: "https://vndb.org/v46150" }
-    ],
-    files: [
-      { label: "Versão completa", url: "https://nekocharon.jp/parano.html", details: "Via Fantia (apoiadores)" }
-    ]
-  },
-  content: "<p><strong>PARANOIA</strong> é o jogo de estreia de Kaoru Nekofuji (original de 2012, relançado em 2018). Duas protagonistas femininas, bullying e amizade rompida. As personagens reaparecem em <em>Menherafflesia</em>.</p>"
-},
+    "saikoro-psycho": {
+        title: "Saikoro Psycho / Dice Psycho (サイコロサイコ)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial (PV embutido)",
+                url: "https://enoshima210.work/2020/06/09/sc7/"
+            }
+        ],
+        categories: ["ADV", "Terror", "Psicopata", "Romance", "Gratuito para Jogar", "Indie"],
+        summary: "Metarou convive com sete garotas literalmente chamadas 'Saiko' (escritas com kanji diferentes), todas psicopatas. Beber, amar e sobreviver: 42 finais, muitos deles morte. Lançado em seis episódios e depois consolidado na Edição Completa; ganhou remake dublado (Seventh Heaven) e versão Switch.",
+        infobox: {
+            image: "https://t.vndb.org/cv/99/81999.jpg",
+            data: {
+                "Título Original": "サイコロサイコ",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · PGN · Regista",
+                "Engine": "RPG Maker VX Ace / TyranoScript",
+                "Gêneros": "ADV, terror, psicopata, romance",
+                "Plataformas": "Windows PC · navegador · Switch · Steam",
+                "Lançamento": "28/08/2019 (Completa: 09/06/2020 · Seventh Heaven: 31/12/2022)",
+                "Duração": "~8h30 (42 finais)",
+                "Classificação": "15+ (PC) / 18+ (Switch)",
+                "Nota": "6,99/10 (162 votos, VNDB — rank 1994)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página da Edição Completa",
+                    url: "https://enoshima210.work/2020/06/09/sc7/"
+                },
+                {
+                    label: "Freem! — Edição Completa",
+                    url: "https://www.freem.ne.jp/win/game/23088"
+                },
+                {
+                    label: "NovelGame — Edição Completa",
+                    url: "https://novelgame.jp/games/show/3431"
+                },
+                {
+                    label: "Remake Seventh Heaven — página oficial",
+                    url: "https://enoshima210.work/saicosh/"
+                },
+                {
+                    label: "Remake — Steam",
+                    url: "https://store.steampowered.com/app/1909880/"
+                },
+                {
+                    label: "Remake — Switch",
+                    url: "https://store-jp.nintendo.com/list/software/70010000063023.html"
+                },
+                {
+                    label: "Patch EN não oficial",
+                    url: "https://ijedi1234.itch.io/dice-psycho-english-patch"
+                },
+                {
+                    label: "VNDB (v29067)",
+                    url: "https://vndb.org/v29067"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — Edição Completa (ZIP)",
+                    url: "https://www.freem.ne.jp/win/game/23088",
+                    details: "Versão oficial gratuita japonesa"
+                },
+                {
+                    label: "Episódios individuais (Freem!)",
+                    url: "https://www.freem.ne.jp/win/game/21714",
+                    details: "1º ao 6º episódio disponíveis separadamente"
+                },
+                {
+                    label: "Steam (chinês, pago)",
+                    url: "https://store.steampowered.com/app/1401220/",
+                    details: "Versão comercial na Steam"
+                },
+                {
+                    label: "Fandiscs: Memento Mori / Promises / Miss Fortune",
+                    url: "https://vndb.org/v46151",
+                    details: "Conteúdo extra de apoiadores"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "A Edição Completa gratuita pode ser jogada no navegador (NovelGame) ou baixada para Windows via Freem!.",
+                    "Extraia os arquivos para uma pasta dedicada e aplique o patch em inglês caso deseje jogar traduzido.",
+                    "O remake dublado 'Seventh Heaven' está disponível para compra na Steam e Nintendo Switch."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Saikoro Psycho</strong> é o projeto mais ambicioso do freeware CHARON: 42 finais, sete protagonistas-homicidas, elenco de dubladoras famosas no remake (Atsumi Tanezaki, Kaori Mizuhashi, Shiori Izawa, Patra Suou). A página oficial declara R15 e 5–6h no remake. Recebeu três fandiscs e o spin-off <em>Kubitori Sarasa</em> compartilha personagens.</p>
 
-"asami-escape": {
-  title: "Asami Escape (あさみエスケープ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2019/10/04/ae/" }],
-  categories: ["ADV", "Escape", "Mobile", "Terror", "Yandere", "Gratuito para Jogar", "Indie"],
-  summary: "Etarou acorda numa sala estranha vigiado por uma mulher pelo monitor. Ela o conhece, ele não lembra de nada — e por algum motivo a irritou. Fuja evitando o olhar dela. Estrutura vertical, quebra-cabeças, dezenas de finais.",
-  infobox: {
-    image: "https://t.vndb.org/cv/43/87243.jpg",
-    data: {
-      "Título Original": "あさみエスケープ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "YANASE GAMES",
-      "Engine": "Engine própria (mobile)",
-      "Gêneros": "ADV, escape, terror, yandere",
-      "Plataformas": "Android · iOS",
-      "Lançamento": "04/10/2019",
-      "Duração": "< 2h",
-      "Classificação": "12+ (Android) / 9+ (iOS)",
-      "Nota": "8,00/10 (4 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2019/10/04/ae/" },
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.AsamiEscape" },
-      { label: "App Store", url: "https://apps.apple.com/app/id1480611383" },
-      { label: "VNDB (v46159)", url: "https://vndb.org/v46159" }
-    ],
-    files: [
-      { label: "Google Play — APK oficial", url: "https://play.google.com/store/apps/details?id=com.AsamiEscape", details: "Gratuito com microtransações" },
-      { label: "App Store", url: "https://apps.apple.com/app/id1480611383", details: "iOS" }
-    ]
-  },
-  content: "<p><strong>Asami Escape</strong> pertence à mesma série de <em>Shihori Escape</em> e compartilha personagens com <em>Utsuro Nikki</em>. Protagonista homúnculo, heroína ojousama cientista, dublagem e sistema de loop.</p>"
-},
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/35/149235.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/40/149240.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/41/149241.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/42/149242.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/67/149267.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/69/149269.jpg" alt="Screenshot 6" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
 
-"overnight-tea": {
-  title: "Overnight Tea (オーバーナイトティ)",
-  addedAt: "2026-12-08",
-  trailers: [{ title: "Página oficial", url: "https://enoshima210.work/2022/02/12/tea/" }],
-  categories: ["ADV", "Mobile", "Terror", "Yandere", "Amnésia", "Gratuito para Jogar", "Indie"],
-  summary: "Sequel direto de Mix Ore. Uma garota que se diz sua namorada aparece diante de você, que perdeu a memória. Deveriam ter um bom relacionamento, mas a verdadeira natureza dela se revela aos poucos. Descubra os motivos reais.",
-  infobox: {
-    image: "https://t.vndb.org/cv/92/70192.jpg",
-    data: {
-      "Título Original": "オーバーナイトティ",
-      "Desenvolvedora": "CHARON",
-      "Publicadora": "YANASE GAMES",
-      "Engine": "Engine própria (mobile)",
-      "Gêneros": "ADV, terror, yandere, amnésia",
-      "Plataformas": "Android · iOS",
-      "Lançamento": "11/02/2022",
-      "Duração": "Não informada",
-      "Classificação": "12+",
-      "Nota": "6,00/10 (4 votos, VNDB)"
-    }
-  },
-  downloads: {
-    officialLinks: [
-      { label: "Site oficial", url: "https://enoshima210.work/2022/02/12/tea/" },
-      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.overnighttea" },
-      { label: "App Store", url: "https://apps.apple.com/app/id1610916719" },
-      { label: "VNDB (v46683)", url: "https://vndb.org/v46683" }
-    ],
-    files: [
-      { label: "Google Play — APK oficial", url: "https://play.google.com/store/apps/details?id=com.overnighttea", details: "Gratuito" },
-      { label: "Pacote Yandere Collection", url: "https://play.google.com/store/apps/details?id=com.charon", details: "Inclui Mikoto Nikki, Mix Ore e Overnight Tea" }
-    ]
-  },
-  content: "<p><strong>Overnight Tea</strong> encerra a trilogia das bebidas iniciada em <em>Mix Ore</em>. Três heroínas (Green Tea, Royal Milk Tea, Peach Tea) com dublagem de Ruri Asano, Fairouz Ai e Minori Suzuki.</p>"
-},
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
+
+    "kubitori-sarasa": {
+        title: "Kubitori Sarasa (クビトリさらさ)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "https://enoshima210.work/2019/03/27/sarasa/"
+            }
+        ],
+        categories: ["ADV", "Terror", "Folclore", "Yokai", "Gratuito para Jogar", "Indie"],
+        summary: "Perdido numa nevasca, um homem é salvo por uma bela mulher e passa a noite na cabana dela. Atacar ou ser atacado? Uma noite com uma youkai decapitadora. Curto, brutal, só finais ruins.",
+        infobox: {
+            image: "https://t.vndb.org/cv/99/49899.jpg",
+            data: {
+                "Título Original": "クビトリさらさ",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON",
+                "Engine": "RPG Maker",
+                "Gêneros": "ADV, terror folclórico, youkai",
+                "Plataformas": "Windows PC",
+                "Lançamento": "27/03/2019 (PT-BR: 07/01/2025)",
+                "Duração": "~22 min",
+                "Classificação": "12+ (patch PT-BR) / 15+",
+                "Nota": "5,35/10 (85 votos, VNDB)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "https://enoshima210.work/2019/03/27/sarasa/"
+                },
+                {
+                    label: "VNDB (v32155)",
+                    url: "https://vndb.org/v32155"
+                }
+            ],
+            files: [
+                {
+                    label: "Patch PT-BR (não oficial, 2025)",
+                    url: "https://vndb.org/r130804",
+                    details: "Tradução em português"
+                },
+                {
+                    label: "Patch EN (White Novels)",
+                    url: "https://vndb.org/r88629",
+                    details: "Tradução em inglês"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o jogo base através do site oficial da CHARON e extraia para uma pasta própria.",
+                    "Aplique o patch em PT-BR ou em Inglês seguindo as instruções do pacote escolhido.",
+                    "Execute o executável principal para jogar."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Kubitori Sarasa</strong> bebe do folclore japonês de decapitação (kubitori) e é um dos títulos mais curtos do estúdio. Compartilha personagens com <em>Saikoro Psycho</em> e <em>Yona Yona</em>.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/32/177732.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/33/177733.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/34/177734.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/35/177735.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/36/177736.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/37/177737.jpg" alt="Screenshot 6" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/38/177738.jpg" alt="Screenshot 7" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de tradução na seção acima.</p>
+        `
+    },
+
+    "traumermaid": {
+        title: "Traumermaid (トラウマーメイド)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial (PV embutido)",
+                url: "https://enoshima210.work/2020/03/03/tm/"
+            }
+        ],
+        categories: ["ADV", "Terror", "Sereia", "Triângulo Amoroso", "Gratuito para Jogar", "Indie"],
+        summary: "Kotarou volta à cidade litorânea natal e reencontra duas amigas de infância: Hinata, tímida como sereia, e Tsubasa, dominadora como princesa. Escolher uma significa afogar a outra num triângulo amoroso distorcido.",
+        infobox: {
+            image: "https://t.vndb.org/cv/88/107788.jpg",
+            data: {
+                "Título Original": "トラウマーメイド",
+                "Desenvolvedora": "CHARON & cream△",
+                "Publicadora": "CHARON · MediBang · PGN",
+                "Engine": "RPG Maker",
+                "Gêneros": "ADV, terror, conto de fadas, triângulo amoroso",
+                "Plataformas": "Windows PC · Steam",
+                "Lançamento": "15/04/2020 (Steam: 09/02/2021)",
+                "Duração": "~3h38",
+                "Classificação": "12+ (grátis) / 15+ (versão paga)",
+                "Nota": "6,45/10 (40 votos, VNDB)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "https://enoshima210.work/2020/03/03/tm/"
+                },
+                {
+                    label: "Freem! (versão gratuita)",
+                    url: "https://www.freem.ne.jp/win/game/22562"
+                },
+                {
+                    label: "Steam (versão paga)",
+                    url: "https://store.steampowered.com/app/1388510/"
+                },
+                {
+                    label: "DLsite (bônus CHARON)",
+                    url: "https://www.dlsite.com/maniax/dlaf/=/link/work/aid/vndb/id/RJ284200.html"
+                },
+                {
+                    label: "BOOTH (bônus cream△)",
+                    url: "https://booth.pm/en/items/1970244"
+                },
+                {
+                    label: "VNDB (v30364)",
+                    url: "https://vndb.org/v30364"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial gratuito",
+                    url: "https://www.freem.ne.jp/win/game/22562",
+                    details: "Versão japonesa gratuita"
+                },
+                {
+                    label: "Patch EN (MTL)",
+                    url: "https://ijedi1234.itch.io/traumermaid-english-patch",
+                    details: "Tradução automática"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe a versão gratuita pelo Freem! ou adquira a edição comercial na Steam.",
+                    "Extraia os arquivos para uma pasta própria e aplique o patch em inglês caso necessário.",
+                    "Execute o arquivo executável para jogar."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Traumermaid</strong> foi produzido em colaboração com o círculo cream△ e tem rotas escritas por duas autoras diferentes. Mistura conto de fadas (A Pequena Sereia) com yandere e morte inevitável de heroína.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/91/188691.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/01/188701.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/02/188702.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
+
+    "utsuro-nikki": {
+        title: "Utsuro Nikki / Utsuro's Diary (うつろにっき)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "https://nekocharon.jp/uturo.html"
+            }
+        ],
+        categories: ["ADV", "Mobile", "Terror", "Yandere", "Diário", "Gratuito para Jogar", "Indie"],
+        summary: "Hatarou tem namorada e é um aluno popular. A namorada Utsuro propõe um diário trocado — e o menor dos gatilhos basta para começar o pesadelo. Estrutura vertical, dezenas de finais, sistema de datas. Primeiro sucesso mobile da CHARON (26/04/2019), com dublagem de Haato Akai, Matsuri Natsuiro e Ruri Asano.",
+        infobox: {
+            image: "https://t.vndb.org/cv/38/47238.jpg",
+            data: {
+                "Título Original": "うつろにっき",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · YANASE GAMES",
+                "Engine": "Engine própria (mobile)",
+                "Gêneros": "ADV, terror, yandere, diário",
+                "Plataformas": "Android · iOS",
+                "Lançamento": "26/04/2019 (versão completa: 25/07/2024)",
+                "Duração": "~1h45",
+                "Classificação": "12+",
+                "Nota": "5,94/10 (56 votos, VNDB)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "links", text: "2. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página oficial",
+                    url: "https://nekocharon.jp/uturo.html"
+                },
+                {
+                    label: "Google Play",
+                    url: "https://play.google.com/store/apps/details?id=com.Uturo"
+                },
+                {
+                    label: "App Store",
+                    url: "https://apps.apple.com/app/id1459925714"
+                },
+                {
+                    label: "VNDB (v30946)",
+                    url: "https://vndb.org/v30946"
+                }
+            ],
+            files: [
+                {
+                    label: "Google Play — APK oficial",
+                    url: "https://play.google.com/store/apps/details?id=com.Uturo",
+                    details: "Versão completa gratuita com anúncios"
+                },
+                {
+                    label: "App Store",
+                    url: "https://apps.apple.com/app/id1459925714",
+                    details: "iOS"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Acesse a Google Play Store (Android) ou a App Store (iOS) através dos links oficiais acima.",
+                    "Baixe e instale o aplicativo diretamente no seu dispositivo móvel."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Utsuro Nikki</strong> é o único título principal da CHARON desenhado para celular na vertical. Tem microtransações, galeria desbloqueável e dezenas de finais. A versão "Loli Edition" (2020) adiciona rota extra. Spin-off: <em>Asami Escape</em>.</p>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais para download em dispositivos Android e iOS na seção acima.</p>
+        `
+    },
+
+    "kimi-to-boku-to-kireigoto": {
+        title: "Kimi to Boku to Kireigoto / You, Me and Empty Words (きみとぼくときれいごと)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "http://nekocharon.web.fc2.com/kimiboku.html"
+            }
+        ],
+        categories: ["ADV", "NVL", "Drama", "Utsuge", "LGBTQ", "Gratuito para Jogar", "Indie"],
+        summary: "Shintarou e seu melhor amigo Akino. Sem heroínas, sem romance: só amizade, outono, traição e palavras vazias. Um dos títulos mais melancólicos do estúdio e o único com protagonista trans. Ganhou remaster comercial em 2026.",
+        infobox: {
+            image: "https://t.vndb.org/cv/66/22666.jpg",
+            data: {
+                "Título Original": "きみとぼくときれいごと",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · Zero Corpse (PT-BR)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, NVL, drama, utsuge, LGBTQ",
+                "Plataformas": "Windows PC · Steam (remaster)",
+                "Lançamento": "28/05/2014 (PT-BR: 09/09/2016 · Remaster: 12/11/2026)",
+                "Duração": "~23 min",
+                "Classificação": "15+",
+                "Nota": "4,85/10 (176 votos, VNDB — rank 1843)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com/kimiboku.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/8418"
+                },
+                {
+                    label: "Remaster 2026 — Steam",
+                    url: "https://store.steampowered.com/app/5341940/"
+                },
+                {
+                    label: "VNDB (v16395)",
+                    url: "https://vndb.org/v16395"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/8418",
+                    details: "Versão japonesa gratuita"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                },
+                {
+                    label: "Sequências: Kakushigoto / Hitorigoto",
+                    url: "https://vndb.org/v24128",
+                    details: "2018 e 2021"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "O remaster comercial de 2026 está disponível diretamente na Steam."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Kimi to Boku to Kireigoto</strong> foge do padrão yandere: é drama puro sobre amizade masculina e identidade de gênero. Recebeu duas continuações (<em>Kakushigoto</em>, 2018; <em>Hitorigoto</em>, 2021) e remaster pago em 2026 com tradução automática em 5 idiomas.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/13/84913.jpg" alt="Screenshot 1" style="max-width: 100%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
+
+    "tsukimi-planet": {
+        title: "Tsukimi Planet (つきみぷらねっと / Planeta Tsukimi)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "http://nekocharon.web.fc2.com/tukimi.html"
+            }
+        ],
+        categories: ["ADV", "Ficção Científica", "Utsuge", "Doença Terminal", "Gratuito para Jogar", "Indie"],
+        summary: "Utarou está em leito de morte e recebe a visita de Tsukimi, uma garota vinda da lua. É a história da última noite dele. 15 minutos, só finais ruins, alienígena + doença terminal.",
+        infobox: {
+            image: "https://t.vndb.org/cv/79/30879.jpg",
+            data: {
+                "Título Original": "つきみぷらねっと",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · Zero Corpse (PT-BR)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, ficção científica, utsuge",
+                "Plataformas": "Windows PC · Steam (remaster)",
+                "Lançamento": "16/11/2015 (PT-BR: 14/10/2016 · Remaster: 21/10/2026)",
+                "Duração": "~15 min",
+                "Classificação": "15+",
+                "Nota": "5,61/10 (178 votos, VNDB — rank 1825)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com/tukimi.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/10507"
+                },
+                {
+                    label: "Remaster 2026 — Steam",
+                    url: "https://store.steampowered.com/app/5341350/"
+                },
+                {
+                    label: "VNDB (v18757)",
+                    url: "https://vndb.org/v18757"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/10507",
+                    details: "Versão japonesa gratuita"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem! ou da página de tradução.",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "O remaster comercial de 2026 está disponível na Steam."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Tsukimi Planet</strong> é o embrião temático de <em>Shitsu Rakuen Karuta</em> (2024) e <em>Kaleido Stella</em>. Curtíssimo, melancólico, com final obrigatoriamente ruim.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/28/109728.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/29/109729.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/30/109730.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
+
+    "full-bokko-youchien": {
+        title: "Full Bokko Youchien / Jardim de Infância Bokko (フルボッコようちえん)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "http://nekocharon.web.fc2.com//fullbokko.html"
+            }
+        ],
+        categories: ["ADV", "Comédia Negra", "Infantil", "Bullying", "Gratuito para Jogar", "Indie"],
+        summary: "Mitarou só tem uma amiga no jardim de infância: Kotomi. Ela é uma tsundere violenta e o resto da turma o persegue. Comédia negra infantil com sangue e homicídio. Tem versão em inglês oficial e remake remaster.",
+        infobox: {
+            image: "https://t.vndb.org/cv/22/153122.jpg",
+            data: {
+                "Título Original": "フルボッコようちえん",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · RPGVeir (EN)",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, comédia negra, bullying",
+                "Plataformas": "Windows PC · Steam (remaster)",
+                "Lançamento": "01/04/2017 (PT-BR: 16/03/2019 · Remaster: 12/2026)",
+                "Duração": "~25 min",
+                "Classificação": "15+",
+                "Nota": "5,20/10 (164 votos, VNDB — rank 1975)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.web.fc2.com//fullbokko.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/14467"
+                },
+                {
+                    label: "Versão EN oficial (itch.io)",
+                    url: "https://rpgveir.itch.io/full-bokko-youchien-english"
+                },
+                {
+                    label: "Remaster — Steam",
+                    url: "https://store.steampowered.com/app/5356430/"
+                },
+                {
+                    label: "VNDB (v22190)",
+                    url: "https://vndb.org/v22190"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/14467",
+                    details: "Versão japonesa gratuita"
+                },
+                {
+                    label: "PT-BR (Zero Corpse)",
+                    url: "https://www.zerocorpse.com.br/",
+                    details: "Tradução não oficial"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Baixe o arquivo compactado através do Freem!, itch.io (versão oficial em inglês) ou Zero Corpse (PT-BR).",
+                    "Extraia o conteúdo para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Execute o arquivo executável para jogar."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Full Bokko Youchien</strong> é prequel de <em>Mikoto Nikki</em> e tem Kotomi como heroína infantil. O remaster 2026 foi reunido no pacote <em>CHARON CLASSIC REMASTER COLLECTION Vol.1</em>.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/98/108098.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/99/108099.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/50/111750.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/51/111751.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
+
+    "kaleido-stella": {
+        title: "Kaleido Stella (万華鏡ステラ / KALEIDO STELLA)",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Página oficial",
+                url: "http://nekocharon.jp/kasutera.html"
+            }
+        ],
+        categories: ["ADV", "Ficção Científica", "Apocalipse", "Alienígena", "Gratuito para Jogar", "Indie"],
+        summary: "Um alienígena destrói a vida pacífica de um grupo de jovens. Para proteger o planeta azul, é preciso lutar — e sacrificar. Primeiro CHARON lançado internacionalmente na Steam/itch.io com tradução oficial.",
+        infobox: {
+            image: "https://t.vndb.org/cv/25/83825.jpg",
+            data: {
+                "Título Original": "万華鏡ステラ",
+                "Desenvolvedora": "CHARON",
+                "Publicadora": "CHARON · MediBang",
+                "Engine": "RPG Maker VX Ace",
+                "Gêneros": "ADV, ficção científica, apocalipse",
+                "Plataformas": "Windows PC · Steam · itch.io",
+                "Lançamento": "21/12/2018 (Steam EN: 20/06/2019)",
+                "Duração": "~7h",
+                "Classificação": "Livre (All ages)",
+                "Nota": "6,93/10 (33 votos, VNDB)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sinopse e Contexto" },
+            { id: "galeria", text: "2. Galeria de Imagens" },
+            { id: "links", text: "3. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Site oficial",
+                    url: "http://nekocharon.jp/kasutera.html"
+                },
+                {
+                    label: "Freem! (download oficial)",
+                    url: "https://www.freem.ne.jp/win/game/19122"
+                },
+                {
+                    label: "Steam (pago, EN)",
+                    url: "https://store.steampowered.com/app/1005890/"
+                },
+                {
+                    label: "itch.io (MediBang)",
+                    url: "https://medibang.itch.io/kaleidostella"
+                },
+                {
+                    label: "DLsite",
+                    url: "https://www.dlsite.com/home/dlaf/=/link/work/aid/vndb/id/RJ244023.html"
+                },
+                {
+                    label: "VNDB (v25250)",
+                    url: "https://vndb.org/v25250"
+                }
+            ],
+            files: [
+                {
+                    label: "Freem! — ZIP oficial",
+                    url: "https://www.freem.ne.jp/win/game/19122",
+                    details: "Versão japonesa gratuita"
+                },
+                {
+                    label: "itch.io — versão EN oficial",
+                    url: "https://medibang.itch.io/kaleidostella",
+                    details: "DRM-free, pago"
+                }
+            ],
+            installation: {
+                title: "Como instalar",
+                steps: [
+                    "Para a versão gratuita em japonês, baixe pelo Freem!, extraia para uma pasta própria e certifique-se de ter o RTP do RPG Maker VX Ace instalado.",
+                    "Para a versão oficial localizada em inglês, adquira e instale diretamente via Steam ou itch.io (DRM-free)."
+                ]
+            }
+        },
+        content: `
+            <h2 id="sinopse">Sinopse e Contexto</h2>
+            <p><strong>Kaleido Stella</strong> é o título mais "comercial" do freeware CHARON: ficção científica, dublagem, arte não-pixel e localização oficial em inglês pela MediBang. Compartilha personagens com <em>Tsukimi Planet</em>.</p>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://t.vndb.org/sf/50/121050.jpg" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/51/121051.jpg" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/52/121052.jpg" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/53/121053.jpg" alt="Screenshot 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://t.vndb.org/sf/54/121054.jpg" alt="Screenshot 5" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte os links oficiais e pacotes de download na seção acima.</p>
+        `
+    },
     "trainwreck": {
         title: "Trainwreck",
         categories: ["Visual Novel", "Indie", "Slice of Life", "Drama"],
