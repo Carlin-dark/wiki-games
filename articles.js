@@ -13751,6 +13751,182 @@ const articlesDatabase = {
             <p>Consulte a página oficial no itch.io, os downloads gratuitos para Windows, macOS e Android (APK), os espelhos jogáveis direto no navegador e os gameplays na seção acima.</p>
         `
     },
+    "lovemaniac-scarlet-lust": {
+        title: "LoveManiac: Scarlet Lust",
+        addedAt: "2026-12-08",
+        trailers: [
+            {
+                title: "Teaser de Revelação",
+                url: "https://www.youtube.com/watch?v=4-7OPL53QNI"
+            },
+            {
+                title: "Trailer de Lançamento (0.3.5 and Scarlet Lust is out!)",
+                url: "https://www.youtube.com/watch?v=CyhFx69r30Q"
+            },
+            {
+                title: "Gameplay Completo",
+                url: "https://www.youtube.com/watch?v=bONdsqhQNvg"
+            }
+        ],
+        categories: ["Fighting", "Bullet Hell", "Pixel Art", "Adulto", "Fangame", "Gratuito para Jogar", "Indie"],
+        summary: "Spin-off oficial do fangame adulto de Undertale LoveManiac ambientado no universo Shiftfell/StoryFell. Você enfrenta Scarlet Lust, uma versão inspirada na Chara, em um combate de chefe único e desafiador com padrões de bullet hell no estilo Undertale (esquiva na caixa e comandos FIGHT/ACT/ITEM/MERCY). Ao vencer, desbloqueia uma cena adulta animada, além de contar com a opção de rasgar as roupas da personagem diretamente no menu.",
+        infobox: {
+            image: "https://img.itch.zone/aW1nLzI5MzgwNDk5LnBuZw==/original/HjNvyn.png",
+            data: {
+                "Título": "LoveManiac: Scarlet Lust (nome antigo: Devilomaniac)",
+                "Tipo": "Spin-off oficial do fangame adulto de Undertale LoveManiac",
+                "Desenvolvedor": "Team Nebula (líder: Limbo) + Wavis ;P (colaborador)",
+                "Publicadora": "Autopublicado — Team Nebula (via itch.io e Patreon)",
+                "Gênero": "Fighting / bullet hell estilo Undertale, pixel art, adulto",
+                "Plataformas": "HTML5 (navegador), Windows, macOS, Linux, Android",
+                "Lançamento": "19 de agosto de 2026 (primeira versão pública 0.1.2)",
+                "Versão Atual": "0.1.43-2 (hotfix de 23/10/2026 — arquivos nomeados 0.1.43)",
+                "Preço": "Grátis",
+                "Classificação Etária": "18+ (adulto, sem censura)",
+                "Idiomas": "Inglês, Espanhol (LatAm)",
+                "Motor": "Base HTML / Scratch",
+                "Nota": "4,4/5 no itch.io (228 avaliações)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sobre o Jogo e Mecânicas" },
+            { id: "status", text: "2. Conteúdo, Controles e Estado Atual" },
+            { id: "galeria", text: "3. Galeria de Imagens" },
+            { id: "links", text: "4. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página Oficial (itch.io — Download Grátis)",
+                    url: "https://team-nebula.itch.io/lovemaniac-scarlet-lust"
+                },
+                {
+                    label: "Jogo Principal (LoveManiac — itch.io)",
+                    url: "https://team-nebula.itch.io/lovemaniac"
+                },
+                {
+                    label: "Patreon Oficial (Acesso Antecipado)",
+                    url: "https://www.patreon.com/cw/NebulaTeam"
+                },
+                {
+                    label: "Devlog Oficial",
+                    url: "https://team-nebula.itch.io/lovemaniac-scarlet-lust/devlog"
+                },
+                {
+                    label: "Blog / Site da Equipe",
+                    url: "https://lovemaniac.neocities.org/blog/"
+                },
+                {
+                    label: "YouTube Oficial (Team Nebula)",
+                    url: "https://www.youtube.com/@Nebula_Team_OFFICIAL"
+                },
+                {
+                    label: "Twitter / X Oficial",
+                    url: "https://x.com/NebulaTeam_LM"
+                },
+                {
+                    label: "TikTok Oficial",
+                    url: "https://www.tiktok.com/@nebula_team_official"
+                },
+                {
+                    label: "Telegram (Comunidade)",
+                    url: "https://t.me/LoveManiacLV"
+                }
+            ],
+            files: [
+                {
+                    label: "itch.io Oficial — Windows / Android / Linux / Mac / Web (v0.1.43)",
+                    url: "https://team-nebula.itch.io/lovemaniac-scarlet-lust",
+                    details: "Downloads oficiais gratuitos sem paywall (PC 33 MB · APK 49 MB · Linux 122 MB · Mac 36 MB · Web 46 MB)"
+                },
+                {
+                    label: "Port / Mod HTML Alternativo de Fã (Corrige Crash do Diálogo)",
+                    url: "https://not-sfw.itch.io/lovemaniac-scarlet-lust-mod",
+                    details: "Build HTML modificada pela comunidade com correção de estabilidade"
+                },
+                {
+                    label: "F95zone — Thread e Espelhos (v0.1.2 — defasada)",
+                    url: "https://f95zone.to/threads/lovemaniac-scarlet-lust-v0-1-2-team-nebula.316607/",
+                    details: "Links alternativos em diversos servidores"
+                },
+                {
+                    label: "Lewd.ninja — 20 Espelhos (v0.1.2 — APK / Win / Linux / HTML)",
+                    url: "https://new.lewd.ninja/game/316607-lovemaniac-scarlet-lust-v012-team-nebula",
+                    details: "Workupload, Datanodes, Gofile, Mega.nz e Vikingfile"
+                },
+                {
+                    label: "LewdGames.to — Win / Linux / Android (185 MB — v0.1.2)",
+                    url: "https://lewdgames.to/lovemaniac-scarlet-lust-team-nebula/",
+                    details: "Espelho alternativo"
+                },
+                {
+                    label: "ChanomHub — Página e Galeria",
+                    url: "https://chanomhub.com/articles/lovemaniac-scarlet-lust-HJ978",
+                    details: "Espelho e capturas de tela"
+                },
+                {
+                    label: "LustGames — Espelho",
+                    url: "https://lustgames.org/Games/LoveManiac-Scarlet-Lust/",
+                    details: "Espelho alternativo"
+                },
+                {
+                    label: "Mod APK (Terceiro — v0.1.4)",
+                    url: "https://techjohnmods.com/lovemaniac-scarlet-lust-mod-apk",
+                    details: "APK modificado de terceiros"
+                },
+                {
+                    label: "Bônus: Jogo Principal LoveManiac 0.3.6_2 APK (MediaFire)",
+                    url: "https://www.mediafire.com/file/udrh010jqef6cq7/Love_Maniac_0.3.6_2.apk/file",
+                    details: "APK do título principal da franquia"
+                }
+            ],
+            installation: {
+                title: "Como Instalar e Jogar (PC, Android, Mac e Web)",
+                steps: [
+                    "Windows / Linux: Baixe o arquivo ZIP oficial (Scarlet Lust 0.1.43_WIND.zip de 33 MB ou LINUX.zip de 122 MB) no itch.io, extraia para uma pasta própria e execute o iniciador.",
+                    "Android: Baixe o arquivo oficial Scarlet Lust 0.1.43_ANDROID.apk (49 MB), habilite a instalação de 'fontes desconhecidas' nas configurações do aparelho e instale.",
+                    "macOS: Baixe o pacote Scarlet Lust 0.1.43_MAC_TEST.zip (36 MB) e siga o mini tutorial incluído dentro do próprio arquivo compactado.",
+                    "Navegador (Offline/HTML5): Baixe o arquivo Scarlet Lust 0.1.43_WEB.html (46 MB) e abra-o em qualquer navegador moderno (ou utilize o mod HTML alternativo caso enfrente crashes nos diálogos)."
+                ]
+            }
+        },
+        content: `
+            <div style="background-color: #331111; border-left: 4px solid #ff4444; padding: 12px; margin-bottom: 20px; border-radius: 4px;">
+                <p style="margin: 0; color: #ff8888;"><strong>AVISO 18+ (CONTEÚDO ADULTO EXPLÍCITO):</strong> Este fangame contém nudez e animações sexuais sem censura. Discrição estritamente recomendada para maiores de 18 anos.</p>
+            </div>
+
+            <p><strong>LoveManiac: Scarlet Lust</strong> (anteriormente intitulado <em>Devilomaniac</em>) é um spin-off oficial gratuito do fangame adulto de <em>Undertale</em> <strong>LoveManiac</strong>, desenvolvido pela <strong>Team Nebula</strong> (liderada por <em>Limbo</em>, em colaboração com <em>Wavis ;P</em>) em base HTML/Scratch e lançado originalmente junto à atualização 0.3.5 do título principal.</p>
+
+            <h2 id="sinopse">Sobre o Jogo e Mecânicas</h2>
+            <p>Ambientado em um universo alternativo <em>"Shiftfell" / StoryFell</em>, o jogo coloca você frente a frente com <strong>Scarlet Lust</strong> — uma variante inspirada na personagem Chara — em uma batalha de chefe única e altamente desafiadora, com duração média de aproximadamente 30 minutos.</p>
+            <ul>
+                <li><strong>Combate Estilo Undertale:</strong> Enfrente padrões intensos de <em>bullet hell</em> desviando dentro da caixa de batalha e alternando entre os comandos clássicos <em>FIGHT, ACT, ITEM</em> e <em>MERCY</em>, culminando em um grande ataque final no último turno.</li>
+                <li><strong>Recompensas e Interações:</strong> Derrotar a chefe desbloqueia uma cena adulta animada (com animações extras adicionadas ao final da luta). Além disso, o menu principal permite rasgar as roupas da personagem interativamente.</li>
+            </ul>
+
+            <h2 id="status">Conteúdo, Controles e Estado Atual</h2>
+            <ul>
+                <li><strong>Controles (PC):</strong> Use as <strong>Setas direcionais</strong> para mover a alma na caixa de combate, <strong>Z</strong> para confirmar ações e <strong>X</strong> para voltar/cancelar. No celular, há suporte embutido a joystick e botões virtuais na tela.</li>
+                <li><strong>Estado do Desenvolvimento:</strong> O projeto continua em desenvolvimento ativo (atualmente na versão <em>0.1.43-2</em>). Há relatos conhecidos de crashes ocasionais ao carregar diálogos, softlock durante o ataque de fogo e instabilidade nos controles mobile, contando atualmente com uma cena adulta principal implementada.</li>
+            </ul>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://img.itch.zone/aW1nLzMxMTMwNjY5LnBuZw==/original/ZCriFC.png" alt="Banner do Cabeçalho" style="max-width: 100%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvNDg3ODE3Ni8zMTEyODk3MC5wbmc=/original/2%2Fm6ce.png" alt="Screenshot 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvNDg3ODE3Ni8zMTEyOTAxMC5wbmc=/original/Iwc11d.png" alt="Screenshot 2" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvNDg3ODE3Ni8zMTEyOTA1OC5wbmc=/original/hpTYwB.png" alt="Screenshot 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://lovemaniac.pro/media/scarlet.webp" alt="Capa Alternativa" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://owo.lewd.ninja/images/games/b_316607_c133d6015a6e8166b06d41714ff7b016.jpg" alt="Capa Lewd.ninja" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://lewdgames.to/wp-content/uploads/LoveManiac-Scarlet-Lust-Team-Nebula1.webp" alt="Screenshot LewdGames 1" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://lewdgames.to/wp-content/uploads/LoveManiac-Scarlet-Lust-Team-Nebula3.webp" alt="Screenshot LewdGames 3" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://lewdgames.to/wp-content/uploads/LoveManiac-Scarlet-Lust-Team-Nebula4.webp" alt="Screenshot LewdGames 4" style="max-width: 31%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte a página oficial no itch.io para baixar gratuitamente a versão mais recente (0.1.43) para Windows, Android, Linux, macOS ou HTML5, além dos espelhos alternativos na seção acima.</p>
+        `
+    },
     "trainwreck": {
         title: "Trainwreck",
         categories: ["Visual Novel", "Indie", "Slice of Life", "Drama"],
