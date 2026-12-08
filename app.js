@@ -1464,6 +1464,36 @@ function getTrailerData(article) {
     return null;
 }
 
+function getYoutubeVideoId(videoUrl) {
+    let url;
+    try {
+        url = new URL(videoUrl);
+    } catch {
+        return null;
+    }
+
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
+
+    const host = url.hostname.toLowerCase();
+    const isYoutubeHost = host === 'youtube.com'
+        || host.endsWith('.youtube.com')
+        || host === 'youtu.be'
+        || host === 'youtube-nocookie.com'
+        || host.endsWith('.youtube-nocookie.com');
+    if (!isYoutubeHost) return null;
+
+    let videoId = null;
+    if (host === 'youtu.be') {
+        videoId = url.pathname.match(/^\/([A-Za-z0-9_-]{11})(?:\/|$)/)?.[1];
+    } else if (url.pathname === '/watch') {
+        videoId = url.searchParams.get('v');
+    } else {
+        videoId = url.pathname.match(/^\/(?:embed|shorts|live)\/([A-Za-z0-9_-]{11})(?:\/|$)/)?.[1];
+    }
+
+    return videoId && /^[A-Za-z0-9_-]{11}$/.test(videoId) ? videoId : null;
+}
+
 function loadHlsLibrary() {
     if (window.Hls) return Promise.resolve(window.Hls);
     if (hlsLibraryPromise) return hlsLibraryPromise;
@@ -2187,17 +2217,23 @@ function renderPage() {
         }
 
         if (Array.isArray(article.trailers) && article.trailers.length) {
-            htmlContent += article.trailers.map(trailer => `
-                <div class="trailer-panel">
-                    <div class="trailer-header"><i class="fa-brands fa-youtube"></i> ${escapeHtml(trailer.title || 'Trailer')}</div>
-                    <div class="video-frame">
-                        <video data-hls-src="${escapeHtml(trailer.url)}" title="${escapeHtml(trailer.title || article.title)}" controls preload="metadata"></video>
+            htmlContent += article.trailers.map(trailer => {
+                const title = trailer.title || 'Trailer';
+                const videoId = getYoutubeVideoId(trailer.url);
+                const player = videoId
+                    ? `<iframe src="https://www.youtube-nocookie.com/embed/${videoId}?rel=0" title="${escapeHtml(title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+                    : `<video data-hls-src="${escapeHtml(trailer.url)}" title="${escapeHtml(title || article.title)}" controls preload="metadata"></video>`;
+
+                return `
+                    <div class="trailer-panel">
+                        <div class="trailer-header"><i class="fa-brands fa-youtube"></i> ${escapeHtml(title)}</div>
+                        <div class="video-frame">${player}</div>
+                        <div class="trailer-actions">
+                            <a href="${escapeHtml(trailer.url)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir trailer</a>
+                        </div>
                     </div>
-                    <div class="trailer-actions">
-                        <a href="${escapeHtml(trailer.url)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir trailer</a>
-                    </div>
-                </div>
-            `).join('');
+                `;
+            }).join('');
         }
 
         if (article.categories) {
