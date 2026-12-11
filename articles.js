@@ -13927,6 +13927,137 @@ const articlesDatabase = {
             <p>Consulte a página oficial no itch.io para baixar gratuitamente a versão mais recente (0.1.43) para Windows, Android, Linux, macOS ou HTML5, além dos espelhos alternativos na seção acima.</p>
         `
     },
+    "circle-play": {
+        title: "CIRCLE PLAY (R18+)",
+        addedAt: "2026-12-11",
+        categories: ["Visual Novel", "Mini-game", "Adulto", "Fangame", "Quiz", "Gratuito para Jogar", "Indie"],
+        summary: "Mini-jogo adulto fanmade baseado em Fundamental Paper Education (FPE), estrelado pela Miss Circle. Consiste em um quiz curto de matemática desenvolvido no WOLF RPG Editor, contando com diferentes reações da professora conforme sua nota final (de 0 a 7) e uma cena adulta animada e interativa desbloqueada ao acertar todas as questões.",
+        infobox: {
+            image: "https://img.itch.zone/aW1nLzIyOTYzMDIyLnBuZw==/original/1HAZWT.png",
+            data: {
+                "Título": "CIRCLE PLAY (R18+)",
+                "Desenvolvedor": "きがんえいじ (kigan'eiji) — círculo ハングリーキャンプ / Hungry Camp",
+                "Publicadora": "Ci-en / DLsite (JP — gratuito) · komorikiri (EN — itch.io)",
+                "Motor": "WOLF RPG Editor (ウディタ)",
+                "Gêneros": "Visual Novel, mini-game, NSFW, fangame, matemática, paizuri",
+                "Plataformas": "Windows PC (não possui versão oficial para Android/APK)",
+                "Lançamento": "07/08/2024 (JP e EN simultaneamente)",
+                "Classificação Etária": "18+ (R18 — conteúdo sexual explícito)",
+                "Tamanho": "20 MB (EN) / 14,12 MB (JP) / 34,62 MB (Open Data)",
+                "Idiomas": "Japonês (original) e Inglês (tradução autorizada)",
+                "Duração": "Poucos minutos",
+                "Nota": "5,0/5 no itch.io (1 avaliação)"
+            }
+        },
+        toc: [
+            { id: "sinopse", text: "1. Sobre o Jogo e Mecânicas" },
+            { id: "walkthrough", text: "2. Dicas e Walkthrough (Spoilers)" },
+            { id: "requisitos", text: "3. Requisitos de Sistema" },
+            { id: "galeria", text: "4. Galeria de Imagens" },
+            { id: "links", text: "5. Links Oficiais e Downloads" }
+        ],
+        downloads: {
+            officialLinks: [
+                {
+                    label: "Página Oficial em Inglês (itch.io — komorikiri)",
+                    url: "https://komorikiri.itch.io/circle-play"
+                },
+                {
+                    label: "Postagem Original em Japonês (Ci-en / DLsite)",
+                    url: "https://ci-en.dlsite.com/creator/17322/article/1207226"
+                },
+                {
+                    label: "Perfil do Criador no Ci-en (Hungry Camp)",
+                    url: "https://ci-en.dlsite.com/creator/17322"
+                },
+                {
+                    label: "DLsite do Criador (Hungry Camp)",
+                    url: "https://www.dlsite.com/maniax/circle/profile/=/maker_id/RG63971.html"
+                },
+                {
+                    label: "Twitter / X do Criador",
+                    url: "https://x.com/camp_of_hunger"
+                },
+                {
+                    label: "Pixiv do Criador",
+                    url: "https://www.pixiv.net/users/45691647"
+                },
+                {
+                    label: "Pixiv do Tradutor (komorikiri)",
+                    url: "https://www.pixiv.net/users/44940837"
+                }
+            ],
+            files: [
+                {
+                    label: "itch.io Oficial — CIRCLE PLAY EN 1.01.zip (20 MB — Recomendado)",
+                    url: "https://komorikiri.itch.io/circle-play",
+                    details: "Versão em inglês corrigida (também inclui a build inicial CIRCLE PLAY EN.zip)"
+                },
+                {
+                    label: "Ci-en Oficial — CIRCLE PLAY.zip (14,12 MB — JP Original)",
+                    url: "https://ci-en.dlsite.com/creator/17322/article/1207226",
+                    details: "Download direto gratuito em japonês (inclui também a versão Open Data de 34,62 MB)"
+                },
+                {
+                    label: "F95zone — Thread Hungry Camp (Two Small Games)",
+                    url: "https://f95zone.to/threads/hanguriikyanfu-hungry-camp-two-small-games.239187/",
+                    details: "Espelho alternativo em fórum (exige login gratuito para visualizar links e anexos)"
+                }
+            ],
+            installation: {
+                title: "Como Instalar e Executar (Windows)",
+                steps: [
+                    "Baixe o arquivo compactado desejado (recomenda-se o 'CIRCLE PLAY EN 1.01.zip' de 20 MB na página oficial do itch.io).",
+                    "Extraia todo o conteúdo do arquivo .zip para uma pasta própria no seu computador.",
+                    "Execute o arquivo 'Game.exe' para iniciar. Caso o Windows SmartScreen exiba um aviso por ser um executável indie, clique em 'Mais informações' e selecione 'Executar assim mesmo'.",
+                    "Nota sobre Mobile: Por ter sido desenvolvido na engine WOLF RPG Editor (ウディタ), não existe build ou APK oficial para Android/iOS."
+                ]
+            }
+        },
+        content: `
+            <div style="background-color: #331111; border-left: 4px solid #ff4444; padding: 12px; margin-bottom: 20px; border-radius: 4px;">
+                <p style="margin: 0; color: #ff8888;"><strong>AVISO 18+ (CONTEÚDO ADULTO EXPLÍCITO):</strong> Este mini-jogo contém uma cena erótica animada e interativa (<em>paizuri</em>) sem censura. Discrição estritamente recomendada para maiores de 18 anos.</p>
+            </div>
+
+            <p><strong>CIRCLE PLAY (R18+)</strong> é um mini-jogo adulto fanmade inspirado em <em>Fundamental Paper Education (FPE)</em> e estrelado pela professora <strong>Miss Circle</strong>. Criado por <strong>kigan'eiji</strong> (<em>きがんえいじ</em>) do círculo japonês <strong>Hungry Camp</strong> (<em>ハングリーキャンプ</em>, também responsável por <em>RAKEIN</em> e <em>Please My Cool Maid</em>), o título recebeu tradução oficial autorizada para o inglês feita por <strong>komorikiri</strong> no mesmo dia de seu lançamento.</p>
+
+            <h2 id="sinopse">Sobre o Jogo e Mecânicas</h2>
+            <ul>
+                <li><strong>Quiz de Matemática Curto:</strong> O jogador responde a uma série rápida de perguntas matemáticas aplicadas pela Miss Circle, com duração total de apenas alguns minutos.</li>
+                <li><strong>Reações Múltiplas e Recompensa:</strong> A professora apresenta falas e reações distintas para cada pontuação obtida (de 0 a 7 acertos), culminando em uma única cena adulta animada e interativa caso o desempenho máximo seja atingido.</li>
+                <li><strong>Sem Atualizações Previstas:</strong> Trata-se de um projeto curto fechado e gratuito, sem planos de expansão futura, disponibilizado inclusive com pacote <em>Open Data</em> (34,62 MB) no Ci-en para facilitar traduções e edições por fãs.</li>
+            </ul>
+
+            <h2 id="walkthrough">Dicas e Walkthrough (Spoilers)</h2>
+            <ul>
+                <li><strong>Requisito para a Cena H:</strong> Para desbloquear a cena adulta (<em>paizuri</em>) ao final, é obrigatório acertar <strong>todas as questões</strong> do teste. Mesmo que você consiga nota A+, errar qualquer pergunta encerra o jogo sem exibir a cena.</li>
+                <li><strong>Truque do Criador:</strong> Segundo dica revelada pelo próprio autor, a <strong>primeira opção</strong> de cada pergunta é sempre a resposta correta.</li>
+                <li><strong>Variações de Final:</strong> Vale a pena testar pontuações diferentes propositalmente para conferir todas as reações únicas da Miss Circle para cada nota de 0 a 7.</li>
+            </ul>
+
+            <h2 id="requisitos">Requisitos de Sistema (PC)</h2>
+            <ul>
+                <li><strong>Sistema Operacional:</strong> Windows 7 / 8.1 / 10 / 11 (confirmado no Windows 8.1 pelo autor)</li>
+                <li><strong>Processador e Vídeo:</strong> CPU básica com gráficos integrados</li>
+                <li><strong>Memória RAM:</strong> ~1 GB de RAM livre</li>
+                <li><strong>Armazenamento:</strong> ~35 MB de espaço livre em disco</li>
+                <li><strong>Controles:</strong> Teclado, mouse ou gamepad</li>
+            </ul>
+
+            <h2 id="galeria">Galeria de Imagens</h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px;">
+                <img src="https://img.itch.zone/aW1hZ2UvMzg1MDIwMy8yMjk2MzAzNC5naWY=/original/%2FqNKlf.gif" alt="GIF de Preview" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://media.ci-en.jp/private/attachment/creator/00017322/3643e6e68e7bb50d541577bc2e10682964a5bef439320d8eb7ac00d7a26e8a28/upload/%E6%96%B0%E8%A6%8F.gif" alt="GIF Original JP" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvMzg1MDIwMy8yMjk2MzAzNS5wbmc=/original/hkfYLV.png" alt="Screenshot 1" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://img.itch.zone/aW1hZ2UvMzg1MDIwMy8yMjk2MzAzNi5wbmc=/original/fd%2Fuve.png" alt="Screenshot 2" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://media.ci-en.jp/private/attachment/creator/00017322/6d798253a21e2381583601922e53e45788b361378e418532442ae634c38ba6b2/image-800.jpg" alt="Imagem Post Original JP 1" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+                <img src="https://media.ci-en.jp/private/attachment/creator/00017322/76dd08ff6fae16a8cfb8895c5f4ba0c7fa748c3419ebb90703a6c621f80ceab/image-800.jpg" alt="Imagem Post Original JP 2" style="max-width: 48%; height: auto; border-radius: 4px; border: 1px solid #ccc;" loading="lazy">
+            </div>
+
+            <h2 id="links">Links Oficiais e Downloads</h2>
+            <p>Consulte a página oficial em inglês no itch.io, a postagem original gratuita no Ci-en e as instruções de execução na seção acima.</p>
+        `
+    },
     "trainwreck": {
         title: "Trainwreck",
         categories: ["Visual Novel", "Indie", "Slice of Life", "Drama"],
